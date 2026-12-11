@@ -66,6 +66,19 @@ Ware auf Spezifikation = 100. Erzeuger bekommt heute für seine Ware 75. Veredel
 **Form:** Projektgesellschaft je Deal mit **wenigen professionellen Investoren**; Struktur vorher vom Anwalt prüfen lassen (KWG/VermAnlG/KAGB – rückzahlbares Geld ohne Erlaubnis ist strafbar).
 **Was wir Investoren zeigen:** Vertrag mit Erzeuger, Vertrag mit Käufer, Laborergebnis, Rechnung je Lieferung.
 
+## 4c. Der ganze Prozess als Dienstleistung (eigener Cashflow)
+Denselben Ablauf, den wir für eigene Ketten nutzen, verkaufen wir auch als Dienst – bezahlt, ohne eigenes Warenrisiko.
+
+| Kunde | Was er braucht | Unser Paket | Preis [A] |
+|---|---|---|---|
+| **Erzeuger im Ausland** | Zugang zu EU-Käufern | „Markt-fertig“: Probe analysieren, Lücke zur Spezifikation, Veredelungsweg, Herkunfts- und Sanktionsnachweise, Vorstellung bei Käufern | 5.000–30.000 € je Projekt oder Erfolgsanteil/Liefervertrag |
+| **Käufer in der EU** (Hütte, Recycler, Industrie) | neue Quelle außerhalb Chinas prüfen | „Lieferanten-Qualifizierung“: Probe ziehen/begleiten, Analyse, Prüfung des Erzeugers vor Ort, Lieferketten-Dokumentation | 3.000–15.000 € je Lieferant |
+| **Investoren / Family Offices** | Deal oder Projekt bewerten | „Technische Prüfung“: Material, Verfahren, Lieferkette, Risiken | 5.000–20.000 € je Prüfung |
+| **Händler ohne eigenes Labor** | einzelne Partie absichern | Zertifikat prüfen, Probenahme-Aufsicht | 800–2.500 € je Einsatz |
+
+**Warum das zum Kern passt:** Jeder Dienst-Kunde ist ein möglicher Partner für eine eigene Kette. Der Erzeuger, den wir beraten, wird unser Lieferant; der Käufer, für den wir prüfen, unser Abnehmer; der Investor, für den wir bewerten, unser Geldgeber.
+**Zu klären:** Haftung und Versicherung für Gutachten/Beratung; Preise sind unbelegt – der erste bezahlte Auftrag zeigt, was der Markt zahlt.
+
 ## 5. Kandidaten für die erste Kette (Hypothesen, zu prüfen)
 | # | Stoff | Erzeuger-Region | Mögliches Problem → Veredelung | Käufer | Hürde |
 |---|---|---|---|---|---|
