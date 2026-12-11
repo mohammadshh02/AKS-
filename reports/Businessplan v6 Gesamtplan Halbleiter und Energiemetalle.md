@@ -23,6 +23,7 @@ _**Dieser Plan beschreibt keine Wege um Sanktionen herum.**_
 | **Eigener Cashflow** | der ganze Ablauf als Dienstleistung für Erzeuger, EU-Käufer, Investoren, Händler | 6.3 |
 | **Kapital** | Investoren und Family Offices am einzelnen Deal, über Projektgesellschaft, nach Anwaltsprüfung | 6.4 |
 | **Werkzeuge** | Lieferketten-Nachweis und eigene KI-Software | 7, 8 |
+| **Vertrieb** | Ansprache von Käufern, Erzeugern und Investoren; Termine 2027; Netzwerk | 11 |
 | **Später** | Recycling: erst Kooperation, dann eigene Vorbehandlung, dann eigenes Verfahren | 9 |
 | **Struktur** | deutsche GmbH (EU, Entwicklung, Förderung) + türkische Ltd. Şti. (Drittländer; der Chemiker führt sie) | 13 |
 
@@ -421,6 +422,179 @@ Weil KI das Fälschen von Dokumenten leichter macht, wird die physische Gegenpr�
 | Future Minerals Forum (Riad) | Golf-Investoren | als Besucher | Jahr 2 |
 | Global Gateway / EU–Zentralasien | Projekte brauchen EU-Abnehmer | als Vertriebspartner | Jahr 2–5 |
 | SGS, Alex Stewart u. a. | unabhängige Prüfung großer Lieferungen | je Lieferung beauftragen | ab Probe-Lieferung |
+
+---
+
+## 11. Vertrieb, Outreach und Netzwerk
+
+Die Gründer wollen jetzt mit der Ansprache beginnen. Dieser Abschnitt sagt, **wen** wir ansprechen, **womit**, **in welcher Reihenfolge** und **auf welchen Terminen**. Abschnitt 10 nennt die Kanäle, Abschnitt 20 den Zeitplan; hier steht die tägliche Arbeit.
+**Quellenlage:** Alle Termine, Beiträge und Firmenangaben stammen aus Such-Snippets (Recherche vom 11.12.2026), nicht aus dem Volltext. **Vor jeder Buchung Termin und Preis beim Veranstalter prüfen.** Es werden keine Namen einzelner Personen genannt. Schätzungen sind mit [A] markiert.
+
+### 11.1 Was wir wem anbieten (drei Sätze)
+| Für wen | Satz für die erste Mail |
+|---|---|
+| **Käufer / Fabriken** | „Wir bauen eine neue Quelle außerhalb Chinas auf: Ware auf Ihre Spezifikation, mit Analyse, Herkunfts- und Sanktionsnachweis. Nennen Sie uns Spezifikation und Abschlag für Ware knapp darunter. Auf Wunsch prüfen wir auch Ihre neuen Lieferanten als Dienst (6.3).“ |
+| **Erzeuger** | „Schicken Sie uns Probe und Analysezertifikat. Wir zeigen, was zur Spezifikation europäischer Käufer fehlt und wie man es behebt – im Tausch gegen einen exklusiven Liefer- und Vermarktungsvertrag.“ |
+| **Investoren** | „Beteiligung an einer einzelnen Lieferung: Erzeuger und Käufer stehen unter Vertrag, die Ware wird unabhängig geprüft, wir tragen einen Eigenanteil. Kein Fonds, kein Festzins.“ |
+
+Wir behaupten nichts, was wir noch nicht haben: keine erfundenen Referenzen, keine Mengen ohne Zusage des Erzeugers.
+
+### 11.2 Reihenfolge und Wochenrhythmus
+Erst Käufer, dann Erzeuger, dann Investoren. Ohne Spezifikation und Abschlag vom Käufer wissen wir nicht, welche Probe wir brauchen. Ohne beides gibt es nichts, was ein Investor finanzieren kann.
+
+| Phase | Wen | Neue Erstkontakte [A] | Wer |
+|---|---|---|---|
+| Woche 1–4 | Käufer: zuerst Händler und Mittelständler, dann Konzerne | 3–4 pro Woche | Ikrom; der Chemiker prüft die Spezifikation |
+| Woche 3–8 | Erzeuger – jeder wird **vorher** geprüft (Abschnitt 12) | 2–3 pro Woche | Ikrom (EU, Golf, Nordafrika), Chemiker (Türkei, Zentralasien) |
+| ab Monat 4 | Investoren – erst nach dem Anwaltsgespräch (6.4) | 1–2 Gespräche pro Monat | Ikrom |
+| laufend | Nachfassen nach 7 und 21 Tagen, danach einmal im Quartal | 5–8 pro Woche | beide |
+
+- **Zeitbudget [A]:** 4–6 Stunden pro Woche und Person. Mehr als etwa 5–7 neue Kontakte pro Woche schaffen zwei nebenberufliche Gründer nicht sauber, weil jede Antwort Arbeit auslöst (Spezifikation, Probe, Prüfung).
+- **Fester Ablauf:** Montag Liste und Prüfung, Dienstag bis Donnerstag Mails und Anrufe, Freitag 30 Minuten gemeinsam: Kontakte eintragen, nächste Woche festlegen.
+- **Händler zuerst** (Schlussfolgerung der Recherche): kürzere Prüfung, kleinere Lose. Sie können später die zwei Bürgen für die MMTA sein (11.7).
+- **Chef oder Einkauf?** Bei Mittelständlern und Händlern direkt die Geschäftsführung. Bei Konzernen den Rohstoffeinkauf **und** parallel die Stelle für verantwortliche Beschaffung.
+- **Dienst als Türöffner:** Die Dienstleistung (6.3) braucht keine Materialfreigabe und lässt sich schneller verkaufen als Ware. Sie bringt die ersten Referenzen.
+
+### 11.3 Wen wir bei Käufern ansprechen
+Die Spalte „Abteilung“ nennt **branchenübliche Bezeichnungen. Sie sind für keine Firma einzeln belegt** – vor der Mail auf der Firmenseite prüfen. Mengen und Spezifikationen der meisten Firmen sind nicht belegt.
+
+| Stoff | Firma, Ort | Was sie kaufen (laut Recherche) | Abteilung / Rolle | So wird ein neuer Lieferant geprüft |
+|---|---|---|---|---|
+| Wolfram | H.C. Starck Tungsten, Goslar | Wolfram-Rohstoffe; Menge nicht belegt | Rohstoffeinkauf; verantwortliche Beschaffung | RMAP-zertifizierte Hütte; eigener Qualifizierungsprozess mit eigenen Audits, laufend wiederholt; Verhaltenskodex; Sanktionsprüfung steht in den Einkaufsbedingungen |
+| Wolfram | Wolfram Bergbau und Hütten, St. Martin (Österreich; Sandvik) | Wolframkonzentrat „aus aller Welt“; wolframhaltiger Schrott (Pulver, Schleifschlamm, Altteile) | Rohstoffeinkauf; Recycling | Bewertung nach Beprobung zu Marktwerten – die Probe ist der erste Schritt |
+| Wolfram, Tantal | Plansee / CERATIZIT / Global Tungsten & Powders (Standorte prüfen) | Wolfram und Tantal; hohe Recyclingquote (CERATIZIT: 91 %) | Rohstoffeinkauf; verantwortliche Beschaffung | gemeinsame Lieferanten-Richtlinie: eigene Sorgfaltsprüfung, solide Finanzen, Rückverfolgbarkeit; Wolfram über RMAP |
+| Wolfram, Germanium u. a. | Umicore (Standort prüfen) | eigenes Rahmenwerk für Wolfram (2026); Anforderungen für Germanium nicht veröffentlicht | Einkauf; nachhaltige Beschaffung | Prüfung und Risikobewertung zu Beginn (OECD, auch Besuche vor Ort); Hochrisikoland → erweiterte Prüfung; Charta muss akzeptiert werden |
+| Gallium | Freiberger Compound Materials, Freiberg | mehrere Dutzend Tonnen Gallium im Jahr (Stand 2023; heutige Quellen unbekannt) | Geschäftsführung; Einkauf | nicht belegt. Halbleiter allgemein: Monate für die Freigabe, 6N und mehr (Sekundärquelle) |
+| Rhenium / Superlegierungen | MTU Aero Engines, München | kauft vermutlich nicht direkt vom Neuling, sondern über zugelassene Legierungshersteller (Schlussfolgerung) | strategischer Einkauf; Lieferantenqualität – eher mit dem **Dienst** ansprechen | Selbstauskunft und Verhaltenskodex Pflicht; branchenübliche Zulassungen dauern „bis zu zwei Jahre“; Händler brauchen EN 9120 |
+| Tantal | TANIOBIS, Goslar | Tantal; Bedarf nicht belegt | Rohstoffeinkauf; verantwortliche Beschaffung | als RMAP-konform gelistet → Herkunftsnachweis nach OECD nötig |
+| Ruthenium, Iridium | Heraeus Precious Metals, Hanau | edelmetallhaltiges Material; Menge nicht belegt | Einkauf; Compliance (Partnerprüfung) | Prüfung **vor** der ersten Annahme: Risikobewertung, Fragebogen, externe Daten, Audit vor Ort; nach LBMA/LPPM |
+| Antimon | Campine, Beerse (Belgien) | 10.000–12.000 t Antimon im Jahr; unter 5 % aus China (1. Halbjahr 2024) | Geschäftsführung; Rohstoffeinkauf | nicht veröffentlicht. Naheliegendster Käufer für gereinigtes Antimon (Schlussfolgerung) |
+| Händler | TRADIUM, Raum Frankfurt (Adresse im Impressum prüfen) | Lagerliste u. a. Gallium, Germanium, Hafnium, Indium, Rhenium | Geschäftsführung; Handel | nicht belegt; vermutlich kürzer als bei Hütten |
+
+**Nicht geprüft – nur als Merkliste, vor Ansprache selbst verifizieren:** Betek, Gühring, Kennametal (Wolfram); PPM Pure Metals, 5N Plus, Indium Corporation, Azur Space, Vital Materials, Nyrstar (Ge/Ga/In); Rolls-Royce, Safran, VDM Metals, Aubert & Duval, Doncasters, Buss & Buss (Re/Superlegierungen); Framatome, Materion (Hf/Ta); Johnson Matthey, Hensel Recycling (PGM); Retorte, Aurubis (Se/Te); Traxys, Wogen, Hydrometal, Haines & Maassen, Possehl Erzkontor, thyssenkrupp Materials Trading (Händler).
+Lieferantenportale mit Anmeldeadresse wurden bei keiner Firma gefunden. Der Weg läuft über Einkauf und die veröffentlichten Lieferanten-Richtlinien.
+
+### 11.4 Erzeuger nach Region
+| Region | Erzeuger | Was dort zu holen ist | Öffentlicher Kanal | Warnung |
+|---|---|---|---|---|
+| Usbekistan | Almalyk MMC | Rhenium, technisches Tellur, technisches Selen – Kandidat für Aufreinigung | Callcenter und Produktblätter auf agmk.uz; Exportabteilung nicht gefunden | offen, ob Verkauf direkt oder über die Börse UzEx (Abschnitt 24, Punkt 8) |
+| Kasachstan | ERG (Pavlodar) | Gallium, geplant 15 t/Jahr | AMM-Kongress Astana, MINEX Kazakhstan | **Menge ist an Mitsubishi gebunden** (Abnahmevertrag über durchschnittlich 15 t/Jahr); höchstens Aufreinigung oder Mehrmenge |
+| Kasachstan | Ulba Metallurgical Plant (90 % Kazatomprom) | Tantal, Niob, Beryllium; **sucht selbst Tantal-Rohstoff** – wir wären eher Lieferant oder Prüfdienst | ulba.kz; AMM-Kongress | **Vertriebstochter in Moskau, Kunden auch in Russland → erst Sanktions- und Endverbleibsprüfung, dann Kontakt zur Sache.** Beryllium und Nuklearbezug sind tabu |
+| Tadschikistan | TALCO Gold | Antimonmetall, neue Anlage bis 5.000 t/Jahr (seit Juli 2026) | über die Delegation der Deutschen Wirtschaft für Zentralasien | **50 % chinesisch (Tibet Huayu)** – Exklusivvertrag unwahrscheinlich |
+| Tadschikistan | Anzob (Eigentümer: US-Firma Comsup Commodities) | Antimon; Konzentrat ging 2024 ganz nach China | über den Eigentümer | Japan und die USA verhandeln bereits im Land – Wettbewerb |
+| Türkei | ODAŞ (Antimonmine); kleinere Betreiber | Antimon | Investor Relations der Holding; MAPEG-Register; MINEX İzmir | türkisches Antimon ging laut Handelsstatistik auch in den Iran → Abnehmer des Erzeugers prüfen; Wolfram-Betreiber nicht belegt |
+| Marokko | Managem | Kobalt, Kupfer, Silber | Kongress IMC Morocco (Verband FDIM) | kein Treffer zu Antimon oder Wolfram – derzeit kein Ziel |
+| Golf | EGA (Abu Dhabi) | Gallium, nur Absichtserklärung | Future Minerals Forum als Zugang zur Region | auf einen US-Rüstungsabnehmer ausgerichtet; frühes Stadium |
+
+**Zugang zu Staatskombinaten** (Schlussfolgerung): förmlicher Brief an die Export- oder Handelsabteilung, begleitet von der deutschen Kammer-Delegation in Almaty (zuständig für Kasachstan, Kirgistan, Tadschikistan, Turkmenistan, Usbekistan; info@ahk-za.kz) und der Botschaft. Eine Messe ist der Anlass für den Termin im Werk – am Messestand selbst sitzt die Verkaufsabteilung selten.
+
+### 11.5 Was ein Erstkontakt enthalten muss
+| Baustein | Inhalt |
+|---|---|
+| Material | Stoff, Form, Reinheit, verfügbare Menge pro Monat |
+| Probe und Analyse | Analysezertifikat eines akkreditierten Labors mit Methode (z. B. GDMS, ICP-MS); Angebot einer Musterlieferung und eines Probeloses |
+| Herkunft | Land und Erzeuger, oder Region mit Zusage der vollen Offenlegung unter Vertraulichkeit |
+| Preis | Formel gegen eine anerkannte Notierung (Argus, Fastmarkets), kein Festpreis |
+| Compliance-Paket | Registerauszug, wirtschaftlich Berechtigte, Sanktions- und Exportkontroll-Erklärung, Anerkennung des Verhaltenskodex des Käufers, eigene Lieferketten-Richtlinie nach OECD, REACH- und Zollstatus |
+| Referenzen | ein bis zwei: Händler, Labor, Bank |
+
+Solange wir noch keine Probe haben (Woche 1–4), ist die erste Mail eine **Frage** nach Spezifikation und Abschlag, kein Angebot. Die Liste ist eine Synthese der Recherche, keine belegte Regel.
+
+**Ablauf beim Käufer** (aus den Richtlinien von H.C. Starck, Heraeus, Umicore, Plansee, MTU abgeleitet): Erstkontakt → Fragebogen und Verhaltenskodex → Sanktions- und Eigentümerprüfung → Herkunftsnachweis → Muster im Labor des Käufers → Probelos → ggf. Audit beim Erzeuger → Rahmenvertrag, danach regelmäßige Wiederholung.
+
+| Kundentyp | Dauer bis zum ersten Los | Stand |
+|---|---|---|
+| Händler | 1–3 Monate | [A] Schätzung, nicht belegt |
+| Hütten und Raffinerien (Wolfram, Antimon, Tantal) | 3–9 Monate | [A] Schätzung, nicht belegt |
+| Halbleiter-Vormaterial | 12–24 Monate | [A] Schätzung; belegt ist nur „Monate für die Freigabe“ |
+| Luftfahrt direkt | 18–36 Monate, nur mit EN 9100/9120 | [A]; belegt: Zulassungen „bis zu zwei Jahre“ (MTU). Besser über zugelassene Legierungshersteller |
+
+### 11.6 Termine 2027 und Reiseplan
+Status: **V** = vom Veranstalter genannt · **L** = nur aus Messeverzeichnissen · **?** = nicht bestätigt oder widersprüchlich. Gut für: E = Erzeuger, K = Käufer, I = Investoren.
+
+| Datum 2027 | Termin | Ort | Kosten | Gut für | Status |
+|---|---|---|---|---|---|
+| 12.–14.01. | **Future Minerals Forum** | Riad | kostenlos für zugelassene Teilnehmer ([FAQ](https://futuremineralsforum.com/frequently-asked-questions)) | E, I | V |
+| 23.–24.02. | LBS Family Office Conference | London | unbekannt | I | V |
+| 02.–03.03. | Argus Rare Earths & Critical Minerals | Washington | unbekannt | K, Marktwissen | V |
+| 07.–10.03. | PDAC (Delegationsreise des BMWE 06.–10.03., Rückmeldung im Januar) | Toronto | unbekannt | E, I | V |
+| 05.–08.04. | Hannover Messe | Hannover | unbekannt | K, wenig Rohstoffbezug | V (eine Tabelle nennt bis 09.04.) |
+| 06.–08.04. | UzMiningExpo | Taschkent | unbekannt | E, eher Bergbautechnik | L |
+| 12.–14.04. | **MMTA-Konferenz für Nebenmetalle** | Seoul | Frühbucher bis 15.11.2026: £950 / £1.250 (Mitglied / Nichtmitglied); regulärer Preis noch offen | E, K | V (Banner nennt 12.–17.04. – klären) |
+| 26.–29.05. | MINEX İzmir | İzmir | unbekannt | E (Türkei) | ? (andere Verzeichnisse: September) |
+| 07.–11.06. | SuperReturn International | Berlin | unbekannt, teuer | I (große Fonds) | V |
+| 10.–11.06. | **AMM-Kongress** | Astana | unbekannt | E (Kasachstan) | V (ein Verzeichnis: „Projektion“) |
+| 22.–24.06. | Mining Week Kazakhstan | Karaganda | unbekannt | E, eher Technik | L |
+| 22.–24.06. | The Battery Show Europe | Stuttgart | unbekannt | K, für unsere Stoffe nur am Rand | V |
+| 23.–25.06. | Single Family Office Symposium (Institutional Investor) | Lausanne | unbekannt | I | L |
+| 19.–22.09. | **T.I.C. Generalversammlung** (Tantal, Niob) | Prag | unbekannt | E, K | V |
+| 21.–23.09. | Mining and Metals Central Asia | Almaty | unbekannt | E | L |
+| 04.–08.10. | EMO (Werkzeugmaschinen; 2027 in Mailand, nicht Hannover) | Mailand | unbekannt | K (Hartmetall) | V |
+| 18.–19.10. | **LME Week** (Seminar 18.10., Dinner 19.10.) | London | unbekannt | K (Händler), I (Finanzierer) | V |
+| 16.–19.11. | **SEMICON Europa** | München | unbekannt | K (Halbleiter) | V |
+| offen | ITIA-Jahrestagung (Wolfram; 2026 in Berlin, offen für Nichtmitglieder) | offen | unbekannt | E, K | ? |
+| offen | EU Raw Materials Week (bisher Nov./Dez.) | Brüssel | unbekannt | Politik, Förderung | ? |
+| offen | Resourcing Tomorrow (15.–17.11. oder 30.11.–02.12.) | London | unbekannt | I, E | ? |
+
+- **Eilig: Das Future Minerals Forum ist in gut vier Wochen (12.–14.01.2027).** Die Teilnahme ist kostenlos, aber nur nach Freigabe durch den Veranstalter. Abschnitt 10 sah es erst für Jahr 2 vor. Wer hin will, registriert sich **diese Woche**. Offen ist, ob Teilnehmer ohne Firma zugelassen werden.
+- **Terminkollision:** T.I.C. Prag (19.–22.09.) und Almaty (21.–23.09.) überschneiden sich. Wenn beide wichtig sind, teilen sich die Gründer auf. Ebenso überschneiden sich SuperReturn und AMM Astana sowie Hannover und Taschkent.
+- **Kein Termin 2027:** Maden Türkiye (nächste Ausgabe 11.–14.05.2028). Für Marokko, die Herbstmesse in Taschkent, MINEX Kazakhstan, GTR Commodities Genf und DERA gibt es noch kein Datum.
+
+**Vorschlag für Jahr 1 – höchstens sechs Termine [A]:**
+| # | Termin | Wer | Zweck | Reise und Hotel [A] |
+|---|---|---|---|---|
+| 1 | Future Minerals Forum, Riad (Januar) | Ikrom | Erzeuger und Staatsfirmen aus Golf, Zentralasien, Afrika; erste Investorenkontakte | 1.500–2.500 € |
+| 2 | MMTA-Konferenz, Seoul (April) | Ikrom | wichtigster Termin für Nebenmetalle; Händler als Erstkäufer und spätere Bürgen | 2.000–3.000 € + Ticket über £1.250 |
+| 3 | AMM Astana (Juni), verbunden mit Terminen im Werk | Chemiker | Erzeuger in Kasachstan; Weiterreise nach Usbekistan nur mit festen Terminen | 1.500–2.500 € + Gebühr |
+| 4 | T.I.C. Prag **oder** Almaty (September) | je nach Stoff | nur, wenn Tantal oder Zentralasien zur ersten Kette gehört | 600–1.500 € + Gebühr |
+| 5 | LME Week, London (Oktober) | Ikrom | Händler, Banken, Handelsfinanzierer; die Nebentermine zählen | 1.000–2.000 € + Gebühren |
+| 6 | SEMICON Europa, München (November) | Chemiker | Einkauf und Technik der Halbleiter-Zulieferer | 300–800 € + Ticket |
+
+**Budget [A]: etwa 8.000–14.000 € für ein Jahr**, ohne die noch unbekannten Teilnahmegebühren. Das liegt über dem Reiseposten in 15.7 (5.000–10.000 €). Wenn das Geld knapp ist: Termine 1, 2 und 6 behalten. Die ITIA-Tagung kommt dazu, sobald Wolfram der Stoff der ersten Kette ist.
+**Abgrenzung zu 20.2:** Reisen ins Werk eines Erzeugers bleiben an die Regel gebunden: erst Probe, dann Reise. Messen und Konferenzen sind die Ausnahme, weil dort viele Kontakte an einem Ort sind. Jede Reise braucht vorher mindestens fünf feste Gesprächstermine [A] – sonst fahren wir nicht.
+
+### 11.7 Wo wir Mitglied werden
+| Organisation | Beitrag / Bedingung (Snippets) | Entscheidung |
+|---|---|---|
+| **ERMA** (Europäische Rohstoffallianz) | Beitritt durch Erklärung und Online-Formular; keine Gebühr genannt | sofort nach Gründung |
+| **Kammern im Ausland** (Delegation Zentralasien in Almaty, AHK Türkei) | eigene Mitgliedschaft, nicht in der IHK enthalten; Beitrag nicht öffentlich | jetzt anfragen; Kontakt geht auch ohne Mitgliedschaft |
+| **MMTA** | £1.400 im Jahr; **zwei Mitglieder müssen bürgen, mit denen wir schon Geschäft gemacht haben** ([MMTA](https://mmta.co.uk/join-the-mmta/)) | erst als Nichtmitglied zur Konferenz, Geschäfte mit zwei Mitgliedern machen, dann Antrag (Jahr 1–2) |
+| **T.I.C.** (Tantal, Niob) | 3.100 € im Jahr für Firmen; Pflicht zur verantwortlichen Beschaffung | nur, wenn Tantal die erste Kette wird |
+| **ITIA** (Wolfram) | Beitrag nicht veröffentlicht; Tagung offen für Nichtmitglieder | nur, wenn Wolfram die erste Kette wird |
+| **BIR** (Recycling) | 2.100 € bzw. 2.550 € im Jahr; Kongresse kosten extra | nur, wenn Schrott ein fester Teil wird |
+| **VDM / BDSV → Circular Metal Association** | Verschmelzungsvertrag vom 11.06.2026; deckt auch den Handel mit Spezialmetallen ab; Beitrag nicht öffentlich | anfragen; sinnvoll für die deutsche Händlerszene |
+| **DEİK** (Türkei) | Beiträge legt der Vorstand fest, dazu Beiträge der Länderräte; Höhe nicht gefunden | mit Gründung der türkischen Firma (İMMİB siehe Abschnitt 10) |
+| **Ost-Ausschuss, NUMOV, Afrika-Verein** | Beiträge nicht öffentlich; manche Veranstaltungen nur für Mitglieder | Beitrag anfragen; höchstens einer, passend zur Region der ersten Kette |
+
+Wichtiger als jede Mitgliedschaft ist, die RMAP- und OECD-Logik zu beherrschen. Danach prüfen alle Wolfram- und Tantal-Käufer aus 11.3.
+
+### 11.8 Investoren ansprechen
+- **Zuerst der Anwalt.** Es gilt 6.4 und 13.2: Projektgesellschaft je Deal, **wenige professionelle Investoren**, Struktur vorher geprüft (KWG, VermAnlG, KAGB). Vor dieser Prüfung führen wir Kennenlern-Gespräche, machen aber kein Angebot und nehmen kein Geld an.
+- **Wen** (Einordnung der Recherche, nicht belegt): Unternehmerfamilien mit Industrie- oder Metallhintergrund in Deutschland, Österreich und der Schweiz; Handelsfinanzierer und Family Offices im Raum Genf/Zug; Family Offices und staatsnahe Geldgeber am Golf; türkische Industrieholdings (Zugang über DEİK und AHK Türkei).
+- **Wo:** Future Minerals Forum (Januar), LBS Family Office Conference (Februar), Symposium in Lausanne (Juni), LME Week (Oktober), Resourcing Tomorrow (Datum offen). SuperReturn ist für Einzeldeals unserer Größe zu groß und zu teuer. Viele Family-Office-Formate lassen Kapitalsuchende vielleicht nur als Sponsor zu – vorher fragen. Empfehlungen über Banken und Handelsfinanzierer bringen vermutlich mehr als Konferenzen.
+- **Was wir mitbringen:** zwei Seiten je Deal (Material, Menge, Spezifikation vorher und nachher, Erzeuger, Käufer mit Absichtserklärung, Spanne, Laufzeit); Sicherheiten (Eigentum an der Ware, Lagerschein, Prüfzertifikat, Versicherung, Zahlungsweg); Risikoliste; Compliance-Paket; Analysezertifikate des Pilotloses; Profile der Gründer; Entwurf der Eckpunkte. Das ist ein Vorschlag, keine belegte Regel.
+- Belegt ist nur der Trend: Direktbeteiligungen von Family Offices stiegen 2025 auf 158 Transaktionen mit 12,9 Mrd. $ ([S&P Global](https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/4/global-family-office-direct-investments-more-than-double-in-2025-100758195)). Zahlen für Rohstoffhandel in unseren Regionen gibt es nicht.
+
+### 11.9 Das Netzwerk, das über uns läuft
+Langfristig ist das Netzwerk der eigentliche Wert: Käufer, Erzeuger, Prüfer, Finanzierer und Investoren, die einander über uns finden. Es entsteht nur durch Disziplin.
+
+| Regel | Umsetzung |
+|---|---|
+| **Jeder Kontakt wird eingetragen** | eine gemeinsame Liste (am Anfang eine Tabelle): Firma, Rolle, Stoff, Spezifikation, Menge, Quelle des Kontakts, Stand der Sanktionsprüfung, letzter Kontakt, nächster Schritt mit Datum |
+| **Kein Kontakt ohne nächsten Schritt** | Wiedervorlage; freitags gemeinsam durchgehen |
+| **Dienst-Kunden werden Kettenpartner** | wie in 6.3: der beratene Erzeuger wird Lieferant, der Käufer wird Abnehmer, der Investor wird Geldgeber – in der Liste markieren |
+| **Wir stellen Kontakte gezielt vor** | nur mit Einverständnis beider Seiten und, wo es um Geschäft geht, mit Vertrag (Exklusivität, Schutz vor Umgehung) |
+| **Eigene KI-Werkzeuge** (Abschnitt 8) | Beobachtung von Nachrichten, Ausschreibungen und Listen je Kontakt; Entwürfe für Nachfass-Mails; Erinnerungen; Abgleich von Spezifikation und Analyse |
+| **Was persönlich bleibt** | Vertrauen, Besuche, Proben, Verhandlung, Freigabe. KI entwirft, ein Gründer liest und sendet. Keine Massenmails |
+
+Persönliche Daten von Ansprechpartnern nur so weit speichern, wie für das Geschäft nötig (Datenschutz mit dem Anwalt klären).
+
+### 11.10 Regeln für die Ansprache
+1. **Keine Ansprache in oder über sanktionierte Länder, Firmen und Personen** – auch nicht über Vermittler, Töchter oder auf Messen (Abschnitt 12).
+2. **Prüfung vor dem ersten Gespräch zur Sache:** Firma, Eigentümer, Vertriebstöchter. Ergebnis in die Kontaktliste. Eine Visitenkarte annehmen ist erlaubt; über Ware, Preise oder Mengen reden wir erst nach der Prüfung.
+3. **Nichts unterschreiben und nichts zahlen ohne rechtliche Prüfung** – auch keine Absichtserklärung, keine Vertraulichkeitsvereinbarung, keine Vermittlungsprovision. Jede Freigabe braucht beide Unterschriften (Abschnitt 22).
+4. **Keine Zusagen zu Menge, Reinheit oder Exklusivität**, die noch kein Vertrag und keine Analyse deckt.
+5. **Im Zweifel nein.**
 
 ---
 
@@ -968,6 +1142,10 @@ Die Recherche kommt hier nicht weiter. Diese Punkte entscheiden über die Zahlen
 - [ ] Beide lesen den Plan und einigen sich auf Modell, Rollen und Zeitbudget.
 - [ ] Punkte 3 und 4 in Woche 1–2 – **vor** dem ersten Laborversuch und vor der Gründung.
 - [ ] 10 Käufer, dann 10 Erzeuger anschreiben (Punkte 1, 2).
+- [ ] **Diese Woche:** entscheiden, ob einer zum Future Minerals Forum nach Riad fährt (12.–14.01.2027, kostenlos nach Freigabe) – wenn ja, sofort registrieren (11.6).
+- [ ] Bis Januar: Datum und regulären Preis der MMTA-Konferenz in Seoul (12.–14.04.2027) beim Veranstalter klären und über die Teilnahme entscheiden; alle anderen Termine aus 11.6 vor einer Buchung beim Veranstalter prüfen.
+- [ ] Kontaktliste anlegen (11.9) und das Erstkontakt-Paket als Vorlage fertig machen (11.5); Wochenrhythmus aus 11.2 starten.
+- [ ] Delegation der Deutschen Wirtschaft für Zentralasien und AHK Türkei anschreiben; Beiträge der Verbände aus 11.7 anfragen.
 - [ ] Erstgespräch beim Anwalt: Erfindungsrechte, Exklusivvertrag, Beratungshaftung, Sanktionen.
 - [ ] Partnervertrag mit Regel für Erfindungen und Patente.
 - [ ] Woche 12: Entscheidung nach dem Kriterium aus 20.1.
