@@ -3,7 +3,7 @@
 _Stand 11.12.2026 · **ein vollständiger Plan, der allein gelesen werden kann.** Er führt Businessplan v5 (Kernkonzept Veredelung + Lieferkette) und Businessplan v4.1 (Handelshaus) zusammen. Wo sich beide widersprechen, gilt v5. Das alte Kerngeschäft aus v4.1 (Kleinlose Schrott sammeln) ist gestrichen; es bleibt nur als Nebengeschäft (Abschnitt 6.2)._
 _**[A]** = Annahme oder Schätzung. Vor Verwendung gegenüber Banken oder Investoren prüfen._
 _**Preise und Zahlen:** Fast alle Preise, Gebühren, Fördersätze und Firmenzahlen stammen aus Such-Snippets (SMM, Argus, Fastmarkets, USGS, Reuters, Händlerseiten, Förderdatenbank, Firmen-Datenbanken), nicht aus dem Volltext. Sie sind zum Teil ungeprüft und widersprechen sich teils. Vor jedem Deal und jedem Antrag an der Primärquelle und mit echten Angeboten prüfen._
-_**Keine Rechts- oder Steuerberatung.** Gesetzestexte wurden nicht am Original geprüft. Die Abschnitte 11, 12 und 13 sind die Fragenliste für Anwalt und Steuerberater._
+_**Keine Rechts- oder Steuerberatung.** Gesetzestexte wurden nicht am Original geprüft. Die Abschnitte 12, 13 und 14 sind die Fragenliste für Anwalt und Steuerberater._
 _**Dieser Plan beschreibt keine Wege um Sanktionen herum.**_
 
 ---
@@ -24,10 +24,10 @@ _**Dieser Plan beschreibt keine Wege um Sanktionen herum.**_
 | **Kapital** | Investoren und Family Offices am einzelnen Deal, über Projektgesellschaft, nach Anwaltsprüfung | 6.4 |
 | **Werkzeuge** | Lieferketten-Nachweis und eigene KI-Software | 7, 8 |
 | **Später** | Recycling: erst Kooperation, dann eigene Vorbehandlung, dann eigenes Verfahren | 9 |
-| **Struktur** | deutsche GmbH (EU, Entwicklung, Förderung) + türkische Ltd. Şti. (Drittländer; der Chemiker führt sie) | 12 |
+| **Struktur** | deutsche GmbH (EU, Entwicklung, Förderung) + türkische Ltd. Şti. (Drittländer; der Chemiker führt sie) | 13 |
 
 **Wo:** EU, Türkei, Zentralasien, Golfstaaten, Asien, Nordafrika – alles, was legal ist.
-**Rote Linie:** keine Geschäfte mit Russland, Belarus, Iran oder anderen sanktionierten Ländern und Personen – auch nicht über die Türkei, Partner oder Provision. Afghanistan bleibt aus dem Kerngeschäft heraus (Abschnitt 11).
+**Rote Linie:** keine Geschäfte mit Russland, Belarus, Iran oder anderen sanktionierten Ländern und Personen – auch nicht über die Türkei, Partner oder Provision. Afghanistan bleibt aus dem Kerngeschäft heraus (Abschnitt 12).
 
 **Womit die Firma Geld verdient:** Veredelungs-Spanne, Handelsspanne auf die laufende Kette (1–4 % vom Volumen; belegt sind 1–2 % für reinen Durchhandel), Honorare für Beratung und Dienste, später Lizenzen.
 
@@ -35,7 +35,7 @@ _**Dieser Plan beschreibt keine Wege um Sanktionen herum.**_
 - Reiner Durchhandel bringt 1–2 % je Trade. Ohne Banklinie kostet die Finanzierung etwa 3 % je Quartal. Das frisst die Spanne auf.
 - Das Modell trägt nur, wenn der **Abschlag für Ware unter Spezifikation** groß genug ist. Dieser Abschlag ist **je Stoff unbekannt**. Es gibt keine öffentliche Quelle. Er entscheidet alles.
 - Eine Kette mit 300.000 € im Monat bringt bei 4 % Spanne etwa 144.000 € Rohertrag im Jahr. Das ist ungefähr die Schwelle, ab der die Firma zwei Vollzeit-Stellen trägt (~12.000 € Kosten im Monat) [A].
-- Ein persönliches Einkommensziel gibt es nicht. Der Plan zeigt neutral, welchen Rohertrag das Modell bringen kann und ab wann es Vollzeit trägt: im schwachen Fall etwa Jahr 5, im mittleren Jahr 2–3, im starken Jahr 2 [A] (Abschnitt 14).
+- Ein persönliches Einkommensziel gibt es nicht. Der Plan zeigt neutral, welchen Rohertrag das Modell bringen kann und ab wann es Vollzeit trägt: im schwachen Fall etwa Jahr 5, im mittleren Jahr 2–3, im starken Jahr 2 [A] (Abschnitt 15).
 
 **Die ersten 90 Tage (Kosten 3.000–8.000 € [A], keine Firma nötig):**
 1. Zuerst klären: Institutslabor, Nebentätigkeit, Erfindungsrechte des Chemikers; EXIST und andere Förderung – **vor** der Gründung.
@@ -53,7 +53,7 @@ _**Dieser Plan beschreibt keine Wege um Sanktionen herum.**_
 ## 2. Das Geschäftsmodell
 
 ### 2.1 Warum es funktionieren kann
-- In Zentralasien, der Türkei und Nordafrika gibt es Erzeuger, deren Ware **knapp an der Spezifikation vorbeigeht**: zu viel Arsen, Blei oder Bismut, falsche Reinheit, schwankende Qualität. Westliche Käufer nehmen sie nicht oder nur mit Abschlag. **Das ist bisher eine Hypothese** (Abschnitt 23).
+- In Zentralasien, der Türkei und Nordafrika gibt es Erzeuger, deren Ware **knapp an der Spezifikation vorbeigeht**: zu viel Arsen, Blei oder Bismut, falsche Reinheit, schwankende Qualität. Westliche Käufer nehmen sie nicht oder nur mit Abschlag. **Das ist bisher eine Hypothese** (Abschnitt 24).
 - Große Händler lösen dieses Problem nicht. Sie handeln, was fertig ist.
 - Wer dem Erzeuger zeigt, wie seine Ware verkaufsfähig wird, bekommt, was sonst niemand bekommt: **Exklusivität**.
 - Das Wissen des Chemikers ist der Grund, warum man uns nicht umgehen kann. Es besteht aus Proben, Versuchen und Verantwortung für das Ergebnis.
@@ -62,7 +62,7 @@ _**Dieser Plan beschreibt keine Wege um Sanktionen herum.**_
 | Schritt | Was | Wer | Dauer [A] |
 |---|---|---|---|
 | 1 | **Käufer zuerst:** Spezifikation und Preis vom Abnehmer holen. Auch fragen: Was zahlt ihr für Ware knapp unter Spezifikation? | Ikrom | 2–4 Wochen |
-| 2 | **Erzeuger finden**, der dieses Material mit Qualitätsproblem hat; Probe und Analysezertifikat anfordern; Partner prüfen (Abschnitt 11) | Ikrom | 2–6 Wochen |
+| 2 | **Erzeuger finden**, der dieses Material mit Qualitätsproblem hat; Probe und Analysezertifikat anfordern; Partner prüfen (Abschnitt 12) | Ikrom | 2–6 Wochen |
 | 3 | **Probe analysieren:** Wo liegt die Lücke zur Spezifikation? | Chemiker | 1–2 Wochen |
 | 4 | **Veredelung im Labor:** Verfahren finden, das die Lücke schließt (Störstoffe entfernen, Reinheit erhöhen, Körnung, Feuchte) | Chemiker | 1–3 Monate |
 | 5 | **Angebot an den Erzeuger:** Wir zeigen das Verfahren und begleiten die Umsetzung – gegen **exklusiven Liefer-/Vermarktungsvertrag** (3–5 Jahre) und/oder Beratungshonorar | beide + Anwalt | 1–2 Monate |
@@ -201,7 +201,7 @@ Preise indikativ, Stand 2025/2026, meist aus Snippets [prüfen]. Die Einstufung 
 | Opportunistisch | Dysprosium/Terbium, Niob | – | kaum Material außerhalb Chinas | nur bei klarer Prämie |
 | **Nicht für uns** | Lithium, Kobalt, Graphit, Vanadium, Helium/Edelgase, hochreiner Quarz | V₂O₅ ~12 $/kg | Massenmärkte oder geschlossene Qualifizierung | – |
 | **Tabu** | Beryllium, Kern-Zirkonium/-Hafnium, Kernmaterial, angereicherte Isotope | – | Nuklear- und Dual-Use-Listen, Giftigkeit | – |
-| **Tabu** | Jede Ware mit Herkunft, Ziel oder Beteiligten aus Russland, Belarus, Iran, Nordkorea; Konflikt-Tantal ohne RMAP; Bergbauware aus Afghanistan | – | Sanktionen, Konfliktmineralien, Taliban-Listen | Abschnitt 11 |
+| **Tabu** | Jede Ware mit Herkunft, Ziel oder Beteiligten aus Russland, Belarus, Iran, Nordkorea; Konflikt-Tantal ohne RMAP; Bergbauware aus Afghanistan | – | Sanktionen, Konfliktmineralien, Taliban-Listen | Abschnitt 12 |
 
 **Hinweis zu den Kleinaufkäufer-Preisen:** Die undatierten Listen deutscher Sondermetall-Aufkäufer liegen bei grob 25–40 % des Metallpreises. Sauberer, analysierter Tantal-Schrott in Großhandelslosen handelte dagegen bei etwa 85–95 % des Metallpreises (USA, Argus-Snippet). Die Lücke dazwischen zeigt: **Analyse und saubere Ware sind Geld wert.** Wie viel davon ein Neuling bekommt, ist offen.
 
@@ -225,7 +225,7 @@ In v4.1 stand Schrott aus Deutschland an erster Stelle. Im neuen Modell stehen *
 **Kasachstan ist als Quelle schwer:** Das Gallium von ERG ist an Mitsubishi verkauft. Ulba verkauft über Langfristverträge. Zhezkazganredmet (Rhenium) hat keinen bekannten Verkaufsweg. **Staatskonzerne haben meist feste Abnehmer.** Deshalb beginnen wir mit mittelgroßen privaten Erzeugern.
 
 ### 5.2 Ausfuhrregeln der Länder (Schrott) – und was für Erzeugerware offen ist
-Die meisten Zielländer verbieten oder verteuern den Schrottexport. Die Regeln nennen meist nur Eisen, Kupfer, Aluminium, Blei. **Keine Quelle nennt Hartmetall-, Tantal-, Superlegierungs- oder Katalysatorschrott ausdrücklich.** Ob Spezialschrott (HS 8101.97, 8103.30, 7503, 8112, 7112) erfasst ist, muss je Land ein Zollagent schriftlich bestätigen. **Für Zwischenprodukte und Erzeugerware gibt es je Land eigene Regeln (Zölle, Lizenzen). Die Recherche hat sie nicht geklärt** (Abschnitt 23). Alles aus Snippets.
+Die meisten Zielländer verbieten oder verteuern den Schrottexport. Die Regeln nennen meist nur Eisen, Kupfer, Aluminium, Blei. **Keine Quelle nennt Hartmetall-, Tantal-, Superlegierungs- oder Katalysatorschrott ausdrücklich.** Ob Spezialschrott (HS 8101.97, 8103.30, 7503, 8112, 7112) erfasst ist, muss je Land ein Zollagent schriftlich bestätigen. **Für Zwischenprodukte und Erzeugerware gibt es je Land eigene Regeln (Zölle, Lizenzen). Die Recherche hat sie nicht geklärt** (Abschnitt 24). Alles aus Snippets.
 
 | Land | Stand 2025/2026 | Folge für uns |
 |---|---|---|
@@ -240,7 +240,7 @@ Die meisten Zielländer verbieten oder verteuern den Schrottexport. Die Regeln n
 | **Türkei** | Kupferschrott seit 2008–2011 registrierungs- oder lizenzpflichtig; Quellen widersprechen sich, ob aufgehoben. Kein Hinweis auf Beschränkung für Wolfram- oder Superlegierungsschrott | **Status bei İMMİB klären** |
 | Algerien, Libyen, Georgien, Tadschikistan, Saudi-Arabien, Aserbaidschan | keine belastbare aktuelle Quelle | erst nach eigener Auskunft planen |
 
-**Wichtig für die Compliance:** Weil Kasachstan den Schrottexport verbietet, ist angebotener „Schrott aus Kasachstan“ ein Warnzeichen (Abschnitt 11).
+**Wichtig für die Compliance:** Weil Kasachstan den Schrottexport verbietet, ist angebotener „Schrott aus Kasachstan“ ein Warnzeichen (Abschnitt 12).
 
 ### 5.3 Märkte und ihre Rolle
 | Region | Rolle | Was konkret | Firma |
@@ -264,7 +264,7 @@ Die meisten Zielländer verbieten oder verteuern den Schrottexport. Die Regeln n
 | **Honorare** für Beratung und Dienste | Verfahrensentwicklung, Begleitung, Prüfungen | 5.000–50.000 € je Projekt; kleinere Einsätze 800–2.500 € |
 | **Später: Lizenz / Patent** | eigenes Verfahren | offen |
 
-Die Rechnung dazu steht in Abschnitt 14.
+Die Rechnung dazu steht in Abschnitt 15.
 
 ### 6.2 Kleine Abschlüsse – Mittel zum Zweck
 Kleine Abschlüsse sind willkommen. Sie bringen Geld für den Aufbau, erste Referenzen und Kontakte. Sie sind nicht das Geschäft.
@@ -362,7 +362,7 @@ Große Plattformen zielen auf Konzerne: Prewave (63 Mio. € Finanzierungsrunde)
 ### 8.2 Module (Reihenfolge)
 | # | Modul | Nutzen | Ab wann [A] |
 |---|---|---|---|
-| 1 | **Sanktions- und Partnerprüfung** mit Prüfprotokoll | jeder Deal | Monat 1–3, mit Standardwerkzeug (Abschnitt 16) |
+| 1 | **Sanktions- und Partnerprüfung** mit Prüfprotokoll | jeder Deal | Monat 1–3, mit Standardwerkzeug (Abschnitt 17) |
 | 2 | **Dokumentenprüfung:** Analysezertifikat, Ursprungszeugnis, Konnossement, Packliste, Wiegeprotokoll auslesen und abgleichen | Betrug früh erkennen | Monat 4–12 |
 | 3 | **Los-Akte / Rückverfolgbarkeit:** Herkunft, Proben, Analysen, Fotos, Siegelnummern je Los | Hütten, Banken, Investoren | Jahr 1–2 |
 | 4 | **CMRT/EMRT automatisch** füllen und prüfen | Kundenanfragen | Jahr 2 |
@@ -370,10 +370,10 @@ Große Plattformen zielen auf Konzerne: Prewave (63 Mio. € Finanzierungsrunde)
 | 6 | Herkunfts-Plausibilität über Spurenelemente | Forschung, evtl. Patent | Jahr 4+ |
 
 ### 8.3 Regeln
-- **Software ist Werkzeug, nicht Geschäft.** Erst intern nutzen, dann im Paket mit Diensten verkaufen. Reine Software verdient wenig (Abschnitt 15): Everledger ist 2023 gescheitert ([SmartCompany](https://www.smartcompany.com.au/startupsmart/news/everledger-blockchain-startup-administration/)); Circulor und Minespider haben nach Jahren nur kleinen Eigenumsatz.
+- **Software ist Werkzeug, nicht Geschäft.** Erst intern nutzen, dann im Paket mit Diensten verkaufen. Reine Software verdient wenig (Abschnitt 16): Everledger ist 2023 gescheitert ([SmartCompany](https://www.smartcompany.com.au/startupsmart/news/everledger-blockchain-startup-administration/)); Circulor und Minespider haben nach Jahren nur kleinen Eigenumsatz.
 - **Software ergänzt, entscheidet nicht.** Jede Freigabe macht ein Mensch, mit Unterschrift.
 - Kosten klein halten: Bausteine nutzen (Sprachmodelle, Sanktionsdaten mit Lizenz), keine Eigenentwicklung von Grund auf [A].
-- Die Module 3 und 6 sind die ehrlichen Kandidaten für ein gefördertes Entwicklungsprojekt (Abschnitt 17). Modul 1 ist Zukauf, keine Forschung.
+- Die Module 3 und 6 sind die ehrlichen Kandidaten für ein gefördertes Entwicklungsprojekt (Abschnitt 18). Modul 1 ist Zukauf, keine Forschung.
 
 ### 8.4 Was KI kann und was nicht
 | KI kann (wir nutzen es) | KI kann nicht (das verkaufen wir) |
@@ -400,7 +400,7 @@ Weil KI das Fälschen von Dokumenten leichter macht, wird die physische Gegenpr�
 **Warum Verarbeitung sich lohnt:** Der Verarbeiter Hydrometal (Belgien) erzielt ~60 % „marge brute“ vom Umsatz, bei nur ~176.000 € Umsatz je Kopf. Reine Händler liegen bei 2–9 %. Wertschöpfung entsteht durch Verarbeitung, nicht durch Handel. (Die belgische Kennzahl ist nicht direkt mit einer Händler-Rohmarge vergleichbar.) **Das stützt auch das Kernmodell:** Veredelung ist Verarbeitung.
 
 **Frühe Position ohne Kapital:** Elektrolyseure liefern Iridium erst ab etwa 2030 in Menge zurück. Wer vorher Rücknahme-Vereinbarungen und Probenahme-Protokolle hat, ist dann vorne [A].
-**Patente:** Ein eigenes Verfahren ist der stärkste Schutz. Erfindungen ab Tag 1 im Laborbuch dokumentieren – aber erst, wenn die Rechte geklärt sind (Abschnitt 13).
+**Patente:** Ein eigenes Verfahren ist der stärkste Schutz. Erfindungen ab Tag 1 im Laborbuch dokumentieren – aber erst, wenn die Rechte geklärt sind (Abschnitt 14).
 
 ---
 
@@ -411,7 +411,7 @@ Weil KI das Fälschen von Dokumenten leichter macht, wird die physische Gegenpr�
 | **Direkte Ansprache** von Hütten, Recyclern, Spezialchemie, Großhändlern | der eigentliche Markt – Nebenmetalle werden außerhalb der Börse gehandelt | Spezifikation erfragen; später Muster mit Analyse | ab Woche 1 |
 | **Gründungsbüro der Hochschule / des Instituts** | EXIST, Labor, Schutzrechte | Termin | Woche 1–2 |
 | **Anlaufstelle Rohstoffe** (DIHK/DERA/GTAI), Auslandshandelskammern | kostenlose Information und Kontakte zu Erzeugern | anrufen | ab Woche 1 |
-| **Lohnveredler und Lohnlabore** in EU und Türkei | Veredelung ohne eigene Anlage | Namen und Preise anfragen (offen, Abschnitt 23) | Monat 2–9 |
+| **Lohnveredler und Lohnlabore** in EU und Türkei | Veredelung ohne eigene Anlage | Namen und Preise anfragen (offen, Abschnitt 24) | Monat 2–9 |
 | **EU-Rohstoff-Mechanismus** | kostenloses Zusammenbringen von Käufern und Anbietern; schließt keine Verträge. Erste Runde April–Sept. 2026 ([DG GROW](https://single-market-economy.ec.europa.eu/news/registration-opens-raw-materials-mechanism-under-eu-energy-and-raw-materials-platform-2025-11-18_en)) | DE-Firma registriert sich als Anbieter. Termin der zweiten Runde unbekannt; ob die TR-Firma zugelassen ist, ist offen | nach Gründung |
 | **Metalshub** | B2B-Plattform, nimmt Händler als Lieferanten auf (u. a. Antimon) | Bedingungen und Gebühren unbekannt | Monat 6–18 |
 | **MMTA** (Verband der Nebenmetall-Händler) | Gegenparteien, Vertragsstandards, Glaubwürdigkeit; nur Firmen mit echtem physischem Handel ([MMTA](https://mmta.co.uk/join-the-mmta/)) | nach ersten echten Lieferungen bewerben | Jahr 1–2 |
@@ -424,7 +424,7 @@ Weil KI das Fälschen von Dokumenten leichter macht, wird die physische Gegenpr�
 
 ---
 
-## 11. Rote Linien: keine Geschäfte mit sanktionierten Ländern
+## 12. Rote Linien: keine Geschäfte mit sanktionierten Ländern
 
 **Regel:** Kein Geschäft mit Russland, Belarus, Iran, Nordkorea oder gelisteten Personen und Firmen (auch Taliban-Listen, Myanmar, Syrien-Restlisten) – **weder direkt noch über die türkische Firma, Partner, Agenten oder gegen Provision**. Keine Ware mit solcher Herkunft, keine solche Bestimmung. Dieser Plan beschreibt keine Wege um Sanktionen herum, und es wird keine geben.
 
@@ -454,9 +454,9 @@ Die Türkei wendet EU-Sanktionen nicht an ([SWP](https://www.swp-berlin.org/en/p
 
 ---
 
-## 12. Zwei Firmen: Deutschland und Türkei
+## 13. Zwei Firmen: Deutschland und Türkei
 
-### 12.1 Was läuft wo
+### 13.1 Was läuft wo
 **Grundregel:** **GmbH (DE)** = Verfahrensentwicklung, Beratung, EU-Kunden, alles, was in die EU eingeführt oder aus der EU ausgeführt wird, Förderung, Software. **Ltd. Şti. (TR)** = Ketten zwischen Drittländern, türkische Erzeuger, Lohnveredelung in der Türkei, Arbeit vor Ort.
 
 | Geschäft | Läuft über | Warum |
@@ -476,20 +476,20 @@ Die Türkei wendet EU-Sanktionen nicht an ([SWP](https://www.swp-berlin.org/en/p
 | | Deutsche GmbH | Türkische Ltd. Şti. |
 |---|---|---|
 | Geschäftsführung | Ikrom (+ Partner) | **der Chemiker** (türkischer Pass) + ggf. Geschäftsführer vor Ort |
-| Sitz | Wohnort der Gründer. Das Bundesland entscheidet über Landesförderung (Abschnitt 17) | Istanbul oder Mersin |
+| Sitz | Wohnort der Gründer. Das Bundesland entscheidet über Landesförderung (Abschnitt 18) | Istanbul oder Mersin |
 | Beteiligung | 50/50 | 50/50 direkt oder Tochter der GmbH – der Steuerberater entscheidet. Die KOSGEB-Gründerförderung verlangt, dass der Gründer selbst mind. 50 % hält; eine 100-%-Tochter der GmbH erfüllt das nicht |
-| Gründung | **nach** der Entscheidung in Woche 12 **und nach** Klärung der Förderfragen (Abschnitt 17.2) | wenn die erste Kette außerhalb der EU konkret ist (etwa Monat 12–24) |
+| Gründung | **nach** der Entscheidung in Woche 12 **und nach** Klärung der Förderfragen (Abschnitt 18.2) | wenn die erste Kette außerhalb der EU konkret ist (etwa Monat 12–24) |
 
 **Offen:** Wie verträgt sich die Geschäftsführung in der Türkei mit der Promotionsstelle in Deutschland und mit Falle 1 unten? Das ist eine Frage für den Steuerberater.
 
-### 12.2 Regeln in Deutschland
+### 13.2 Regeln in Deutschland
 | Thema | Was gilt | Wann |
 |---|---|---|
 | Gründung | GmbH (25.000 €, 12.500 € einzahlen) oder UG; Handelsregister, Gewerbe, Transparenzregister | nach Förderklärung |
-| Arbeitnehmererfindung, Nebentätigkeit | Abschnitt 13 | **vor dem ersten Laborversuch** |
+| Arbeitnehmererfindung, Nebentätigkeit | Abschnitt 14 | **vor dem ersten Laborversuch** |
 | Zoll | EORI-Nummer; Einfuhr von Proben mit Papieren | vor erstem Import/Export |
 | Exportkontrolle | Dual-Use-VO 2021/821, neue Anhang-I-Liste (VO 2025/2003) ([EU](https://policy.trade.ec.europa.eu/news/2025-update-eu-control-list-dual-use-items-2025-09-08_en)); AWG/AWV, BAFA. Auch die **veredelte** Ware einstufen (höhere Reinheit kann die Einstufung ändern) | vor jedem Export |
-| Sanktionen | Abschnitt 11 | jeder Deal |
+| Sanktionen | Abschnitt 12 | jeder Deal |
 | Konfliktmineralien | VO 2017/821 für Wolfram und Tantal über Mengenschwellen; RMAP-Kette nutzen | ab größeren Importen |
 | Chemikalienrecht | Ob für eingeführte Stoffe Pflichten nach REACH entstehen, ist **nicht recherchiert** | vor erstem Import größerer Mengen klären |
 | Abfallrecht | Sammler/Händler/Makler: Anzeige § 53 KrWG; gefährliche Abfälle: Erlaubnis § 54 KrWG; klären, ob Ware (auch Rückstände) Abfall oder Produkt ist | vor erstem Ankauf von Schrott oder Rückständen |
@@ -502,7 +502,7 @@ Die Türkei wendet EU-Sanktionen nicht an ([SWP](https://www.swp-berlin.org/en/p
 | Labor (später) | ISO/IEC 17025 über DAkkS; Arbeitsschutz, Gefahrstoffe | Jahr 4+ |
 | Steuern | Körperschaft- und Gewerbesteuer zusammen ~30 %; Umsatzsteuer, bei Schrott oft Reverse Charge (§ 13b UStG) | laufend |
 
-### 12.3 Regeln in der Türkei
+### 13.3 Regeln in der Türkei
 | Thema | Was gilt | Wann |
 |---|---|---|
 | Gründung | Ltd. Şti. (50.000 TRY) oder A.Ş. (250.000 TRY); MERSİS, Steuernummer; 2–4 Wochen | bei Bedarf |
@@ -516,34 +516,34 @@ Die Türkei wendet EU-Sanktionen nicht an ([SWP](https://www.swp-berlin.org/en/p
 | Geldwäsche | MASAK-Pflichten | laufend |
 | Sanktionen | türkisches Recht reicht **nicht** – EU-Regeln gelten über die Gründer | immer |
 
-### 12.4 Die drei steuerlichen Fallen (der Steuerberater muss sie klären)
+### 13.4 Die drei steuerlichen Fallen (der Steuerberater muss sie klären)
 1. **Ort der Geschäftsleitung:** Wird die türkische Firma faktisch aus Deutschland geführt, ist sie steuerlich deutsch. → Echte Substanz in der Türkei: Büro, Geschäftsführer vor Ort, Entscheidungen dort.
 2. **Hinzurechnungsbesteuerung (AStG):** Niedrig besteuerte türkische Gewinne aus Geschäften mit der deutschen Schwester oder den Gesellschaftern können in Deutschland nachbesteuert werden. → Die türkische Firma handelt mit Dritten, nicht im Kreis.
 3. **Verrechnungspreise:** DE–TR nur zu Marktpreisen, dokumentiert – auch für Verfahrenswissen, Beratung, Probenahme und Software.
 
 ---
 
-## 13. Was vor dem Start geklärt sein muss
+## 14. Was vor dem Start geklärt sein muss
 
 | Punkt | Warum | Wer |
 |---|---|---|
 | **Labor und Erfindungen des Chemikers** | Darf er das Institutslabor nutzen? Ist die Nebentätigkeit erlaubt? Als Angestellter gehören Erfindungen in der Regel dem Arbeitgeber oder der Hochschule (Arbeitnehmererfindungsgesetz). → **Vor dem ersten Versuch klären**, sonst gehört das Verfahren nicht uns. Auswege: Lizenz vom Institut oder Entwicklung außerhalb | Chemiker + Institut + Anwalt |
-| **Förderung vor Gründung** | Dieses Modell ist ein **Technologie-Vorhaben**. EXIST, Forschungszulage und ZIM passen viel besser als bei reinem Handel. Aber: Wer zu früh gründet oder beginnt, kann Stipendien verlieren (Abschnitt 17.2) | beide + Gründungsbüro |
+| **Förderung vor Gründung** | Dieses Modell ist ein **Technologie-Vorhaben**. EXIST, Forschungszulage und ZIM passen viel besser als bei reinem Handel. Aber: Wer zu früh gründet oder beginnt, kann Stipendien verlieren (Abschnitt 18.2) | beide + Gründungsbüro |
 | **Proben-Einfuhr** | Zoll, ggf. Gefahrgut, Dual-Use; nie ohne Papiere | Ikrom |
 | **Haftung für Beratung** | Was, wenn das Verfahren beim Erzeuger nicht funktioniert? Haftung im Vertrag begrenzen; Versicherung anfragen | Anwalt, Makler |
 | **Exklusivvertrag** | mit Mindestmengen, Laufzeit, Schutz gegen Umgehung, Geheimhaltung für das Verfahren; unterschrieben **vor** der Offenlegung | Anwalt |
-| **Sanktions- und Partnerprüfung** | jeder Erzeuger, Eigentümer, jede Bank (Abschnitt 11) | Ikrom |
+| **Sanktions- und Partnerprüfung** | jeder Erzeuger, Eigentümer, jede Bank (Abschnitt 12) | Ikrom |
 | **Partnervertrag** | Anteile, Rollen, Zeitbudget, Ausstieg, Erfindungen und Patente | beide + Anwalt |
 | **Bank** | Nimmt sie eine neue kleine Firma im Metallhandel an? | Ikrom |
 | **Berufsrecht** | falls der Chemiker Patentanwalt wird: Vereinbarkeit mit Geschäftsführung und Beteiligung prüfen | Chemiker |
 
 ---
 
-## 14. Wirtschaftlichkeit [A]
+## 15. Wirtschaftlichkeit [A]
 
-Es gibt kein persönliches Einkommensziel. Dieser Abschnitt zeigt neutral, welchen **Rohertrag der Firma** das Modell bringen kann und ab wann es zwei Vollzeit-Stellen trägt. Rohertrag heißt hier: Verkauf minus Einkauf, Veredelung, Transport, Prüfung und Finanzierung. **Alle Rechnungen sind Annahmen [A].** Belegt sind nur die Vergleichswerte in 14.1.
+Es gibt kein persönliches Einkommensziel. Dieser Abschnitt zeigt neutral, welchen **Rohertrag der Firma** das Modell bringen kann und ab wann es zwei Vollzeit-Stellen trägt. Rohertrag heißt hier: Verkauf minus Einkauf, Veredelung, Transport, Prüfung und Finanzierung. **Alle Rechnungen sind Annahmen [A].** Belegt sind nur die Vergleichswerte in 15.1.
 
-### 14.1 Was die Belege sagen (Vergleichswerte, alle aus Snippets)
+### 15.1 Was die Belege sagen (Vergleichswerte, alle aus Snippets)
 | Befund | Zahl | Quelle |
 |---|---|---|
 | Durchhandel (Kauf und Verkauf gleichzeitig) | **1–2 % je Trade** | [GTR](https://www.gtreview.com/news/global/lenders-turned-down-tmt-metals-in-2021-rates-made-no-commercial-sense/) (Einzelfall 2021, Nickel) |
@@ -564,7 +564,7 @@ Es gibt kein persönliches Einkommensziel. Dieser Abschnitt zeigt neutral, welch
 3. Mehr als ~10 % vom Umsatz verdient kein gefundener Händler. Höhere Werte gibt es nur bei eigener Verarbeitung.
 4. **Der Abschlag je Stoff ist unbekannt und entscheidet alles.** Erst Schritt 1 der 90 Tage (Käufer fragen) macht aus der Rechnung eine Zahl.
 
-### 14.2 Das Rechenbeispiel (nur zur Logik, alle Zahlen [A])
+### 15.2 Das Rechenbeispiel (nur zur Logik, alle Zahlen [A])
 | Posten | Wert |
 |---|---|
 | Ware auf Spezifikation | 100 |
@@ -578,7 +578,7 @@ Es gibt kein persönliches Einkommensziel. Dieser Abschnitt zeigt neutral, welch
 Bei 300.000 € im Monat sind das ~21.000 € Rohertrag im Monat; bei 1 Mio. € ~70.000 €.
 → Ob der Abschlag wirklich 25 % ist oder nur 5 %, entscheidet alles. Bei 5 % Abschlag bleibt in diesem Beispiel nichts übrig.
 
-### 14.3 Was eine Kette bringt
+### 15.3 Was eine Kette bringt
 Rohertrag einer Kette je Monat und je Jahr, bei drei Spannen. 2 % steht für reinen Durchhandel (belegt), 4 % für die obere Handelsspanne [A], 7 % für das Rechenbeispiel mit Veredelung [A].
 
 | Volumen der Kette | 2 % | 4 % | 7 % |
@@ -589,11 +589,11 @@ Rohertrag einer Kette je Monat und je Jahr, bei drei Spannen. 2 % steht für rei
 | 5 Mio. €/Monat | 100.000 € = 1,2 Mio. €/Jahr | 200.000 € = 2,4 Mio. €/Jahr | 350.000 € = 4,2 Mio. €/Jahr |
 
 **Lesart:**
-- Die Vollzeit-Schwelle (~144.000 €/Jahr, 14.5) erreicht **eine** Kette mit 300.000 €/Monat bei 4 %. Bei 2 % braucht es 600.000 €/Monat, bei 7 % reichen ~170.000 €/Monat.
-- Die Werte gelten nur, wenn die Finanzierung in der Spanne schon bezahlt ist (wie im Rechenbeispiel). Sonst gilt 14.4.
+- Die Vollzeit-Schwelle (~144.000 €/Jahr, 15.5) erreicht **eine** Kette mit 300.000 €/Monat bei 4 %. Bei 2 % braucht es 600.000 €/Monat, bei 7 % reichen ~170.000 €/Monat.
+- Die Werte gelten nur, wenn die Finanzierung in der Spanne schon bezahlt ist (wie im Rechenbeispiel). Sonst gilt 15.4.
 - Beteiligt sich ein Investor (6.4), geht ein Teil des Rohertrags an ihn. Das ist hier nicht abgezogen.
 
-### 14.4 Gebundenes Kapital – warum die Finanzierung entscheidet
+### 15.4 Gebundenes Kapital – warum die Finanzierung entscheidet
 Zwischen unserer Zahlung an den Erzeuger und der Zahlung des Käufers liegen 45–90 Tage [A]. So lange ist das Geld gebunden. Grobe Rechnung: Monatsvolumen × 1,5 (45 Tage) bis × 3 (90 Tage).
 
 | Volumen der Kette | gebunden bei 45 Tagen | gebunden bei 90 Tagen |
@@ -618,7 +618,7 @@ Dieses Geld haben wir nicht. Es muss vom Käufer (Akkreditiv, Vorkasse), von ein
 4. Ein Akkreditiv ist viel billiger (~0,3 % je Quartal plus Fixkosten), braucht aber eine Linie. Neugründungen müssen meist 100 % bar hinterlegen [unbelegt].
 5. Faustregel aus den Bilanzen etablierter Händler: etwa 0,10–0,12 € Eigenkapital je 1 € Jahresumsatz, plus Banklinien. Eine Kette mit 300.000 €/Monat (3,6 Mio. € im Jahr) entspräche 360.000–430.000 €. Das zeigt, warum Investoren am Deal (6.4) zum Modell gehören.
 
-### 14.5 Laufende Kosten und Vollzeit-Schwelle
+### 15.5 Laufende Kosten und Vollzeit-Schwelle
 | Laufende Kosten pro Monat (DE, zwei Vollzeit-Gehälter) [A] | ca. |
 |---|---|
 | zwei Geschäftsführergehälter inkl. Nebenkosten | 8.000 € |
@@ -631,11 +631,11 @@ Dieses Geld haben wir nicht. Es muss vom Käufer (Akkreditiv, Vorkasse), von ein
 
 Nebenberuflich ohne Gehälter: ~3.000–4.000 €/Monat [A].
 
-**Umstieg auf Vollzeit [A]:** 6 Monate in Folge über ~12.000 € Rohertrag **und** 6 Monatskosten Reserve **und** mindestens eine Kette mit Rahmenvertrag auf beiden Seiten. Ein Stipendium (Abschnitt 17) kann die Zeit davor überbrücken.
+**Umstieg auf Vollzeit [A]:** 6 Monate in Folge über ~12.000 € Rohertrag **und** 6 Monatskosten Reserve **und** mindestens eine Kette mit Rahmenvertrag auf beiden Seiten. Ein Stipendium (Abschnitt 18) kann die Zeit davor überbrücken.
 
 Nicht eingerechnet: weitere Mitarbeiter, eigenes Labor, eigene Anlage. Mit mehreren Ketten steigen die Kosten.
 
-### 14.6 Szenarien: Rohertrag der Firma (alle Zahlen [A], in T€ pro Jahr)
+### 15.6 Szenarien: Rohertrag der Firma (alle Zahlen [A], in T€ pro Jahr)
 Aufbau: Ketten (Volumen × Spanne) + kleine Abschlüsse + Dienste. Die Spanne ist nach Finanzierung gemeint.
 
 | | Jahr 1 | Jahr 2 | Jahr 3 | Jahr 5 |
@@ -654,13 +654,13 @@ Aufbau: Ketten (Volumen × Spanne) + kleine Abschlüsse + Dienste. Die Spanne is
 **Lesart:**
 - **Vollzeit-Schwelle (144 T€):** schwach erst in Jahr 5, mittel knapp in Jahr 2 und sicher in Jahr 3, stark in Jahr 2.
 - **Jahr 1 kostet Geld.** Die nebenberuflichen Kosten (36–48 T€) sind im schwachen und mittleren Fall nicht gedeckt.
-- Der schwache Fall ist reiner Durchhandel. Er funktioniert nur, wenn der Käufer finanziert (14.4). Sonst ist er ein Verlust.
+- Der schwache Fall ist reiner Durchhandel. Er funktioniert nur, wenn der Käufer finanziert (15.4). Sonst ist er ein Verlust.
 - Der starke Fall setzt voraus, dass der Abschlag wirklich groß ist, die Veredelung im Betrieb klappt und Geldgeber 4,5–9 Mio. € Umlaufkapital stellen. Er ist eine Obergrenze, kein Plan.
 - Das Ziel „1–5 Mio. € im Monat **je Kette**“ ist langfristig (Jahr 5–10+). In den Szenarien bis Jahr 5 steht es nur als Summe aller Ketten.
 - Dienste hängen nicht am Metallpreis. Sie sollen früh einen Teil der Fixkosten tragen.
 - **Kein Wert ist belegt.** Die 90 Tage ersetzen die Annahmen durch echte Angebote.
 
-### 14.7 Startkosten für dieses Modell [A]
+### 15.7 Startkosten für dieses Modell [A]
 | Posten | Betrag |
 |---|---|
 | **Phase 1 – die ersten 90 Tage:** Proben, Kurier, Analysen, Erstgespräch beim Anwalt. Keine Firma, kein Gerät, kein Lager | **3.000–8.000 €** |
@@ -678,19 +678,19 @@ Aufbau: Ketten (Volumen × Spanne) + kleine Abschlüsse + Dienste. Die Spanne is
 | **Summe Phase 2** | **~75.000–160.000 €** |
 | **Schlanker Weg:** UG, keine kleinen Abschlüsse auf eigene Rechnung, Pilotmenge vom Käufer vorfinanziert | **~45.000–70.000 €** |
 | Gründung TR (später) | ~3.000–5.000 € + 50.000 TRY |
-| **Nicht enthalten:** Umlaufkapital der laufenden Kette (150.000–900.000 € bei 100.000–300.000 €/Monat, siehe 14.4) | kommt vom Käufer, Finanzierer oder Investor |
+| **Nicht enthalten:** Umlaufkapital der laufenden Kette (150.000–900.000 € bei 100.000–300.000 €/Monat, siehe 15.4) | kommt vom Käufer, Finanzierer oder Investor |
 
-Ein RFA-Handgerät (11.000–21.000 € gebraucht, plus Genehmigung) ist in diesem Modell **kein Startposten** mehr. Es lohnt nur, wenn kleine Abschlüsse mit Schrott regelmäßig werden (Abschnitt 16).
+Ein RFA-Handgerät (11.000–21.000 € gebraucht, plus Genehmigung) ist in diesem Modell **kein Startposten** mehr. Es lohnt nur, wenn kleine Abschlüsse mit Schrott regelmäßig werden (Abschnitt 17).
 
-Zuschüsse und Stipendien (Abschnitt 17) können einen Teil tragen. KfW-Kredite sind möglich, aber mit persönlicher Haftung.
+Zuschüsse und Stipendien (Abschnitt 18) können einen Teil tragen. KfW-Kredite sind möglich, aber mit persönlicher Haftung.
 
 ---
 
-## 15. Vergleich: Was junge Firmen nach 5–6 Jahren erreicht haben
+## 16. Vergleich: Was junge Firmen nach 5–6 Jahren erreicht haben
 
 Grundlage ist eine eigene Recherche zu Firmen, die etwa 2017–2022 gegründet wurden. **Alle Angaben stammen aus Snippets und Firmen-Datenbanken; sie sind ungeprüft und widersprechen sich teils deutlich.** Jahresabschlüsse wurden nicht eingesehen.
 
-### 15.1 Wie vergleichbare Firmen aussehen
+### 16.1 Wie vergleichbare Firmen aussehen
 | Typ | Beispiel | Alter bei Messung | Köpfe | Umsatz | Kapital |
 |---|---|---|---|---|---|
 | Sammler | ScrapBees, Neuss (2020) | ~5 Jahre | ~60 | nicht gefunden | ~6,3 Mio. € |
@@ -705,10 +705,10 @@ Grundlage ist eine eigene Recherche zu Firmen, die etwa 2017–2022 gegründet w
 
 **Wichtig:** Für kleine, inhabergeführte Händler von Nebenmetallen wurde **keine einzige** Firma mit Zahlen gefunden – auch nicht in der Türkei oder den VAE. Solche Firmen stehen nicht in Presse und Datenbanken. Fehlende Treffer heißen nicht, dass es sie nicht gibt. Eine Umsatz- oder Ertragsspanne für eine Firma wie unsere nach 5–6 Jahren lässt sich **nicht belegen**. Die Firmen oben sind fast alle mit Wagniskapital finanziert und kein Maßstab für zwei Gründer.
 
-### 15.2 Lehren
+### 16.2 Lehren
 | Lehre | Beleg | Folge für uns |
 |---|---|---|
-| **Die Kreditlinie ist der Engpass.** Ein Handelshaus wächst so schnell, wie Linien und Geldgeber es zulassen | Der Verband MMTA berichtet: Rekordpreise zwingen Händler, Linien stark zu ziehen; Chancen haben mittelgroße Firmen mit Linien; einige kleine Spezialhändler haben aufgegeben | Finanzierung früh mitdenken (14.4); Investoren am Deal (6.4) |
+| **Die Kreditlinie ist der Engpass.** Ein Handelshaus wächst so schnell, wie Linien und Geldgeber es zulassen | Der Verband MMTA berichtet: Rekordpreise zwingen Händler, Linien stark zu ziehen; Chancen haben mittelgroße Firmen mit Linien; einige kleine Spezialhändler haben aufgegeben | Finanzierung früh mitdenken (15.4); Investoren am Deal (6.4) |
 | **Darlehen gegen Abnahme** ist das einzige gefundene Wachstumsmodell ohne Abgabe von Firmenanteilen | Xcelsior / Wogen: 4 Mio. $ Darlehen gegen sieben Jahre Antimon-Abnahme | Vorbild für Investoren-Stufe 3 |
 | **Software allein verdient wenig** | Circulor: unter 1 Mio. £ Umsatzklasse nach 6 Jahren und 39–45 Mio. $ Kapital, Stellen abgebaut. Minespider: ~0,25 Mio. $ (Schätzung). Everledger: 2023 gescheitert, als ein Investor nicht zahlte | Software bleibt Werkzeug und Teil der Dienste (Abschnitt 8) |
 | **Umsatz schützt nicht** | Metaloop: 27,3 Mio. € Umsatz (2021), 16 Mio. € frisches Kapital (2023), Insolvenz Juni 2026 mit ~11 Mio. € Forderungen; genannte Ursache: „kapitalintensives Plattformmodell“ | dünne Margen tragen kein großes Team. Kleine Mannschaft, Rohertrag statt Umsatz messen |
@@ -719,7 +719,7 @@ Grundlage ist eine eigene Recherche zu Firmen, die etwa 2017–2022 gegründet w
 
 ---
 
-## 16. Werkzeugkasten mit Kosten
+## 17. Werkzeugkasten mit Kosten
 
 Alle Zahlen aus Snippets. **[unbelegt]** = Fachwissen ohne Quelle.
 
@@ -728,7 +728,7 @@ Alle Zahlen aus Snippets. **[unbelegt]** = Fachwissen ohne Quelle.
 | **Akkreditiv** | ~0,3 % vom Warenwert je Quartal plus Fixposten (mind. ~150 € je Position). Bei 100.000 €: 600–900 € unbestätigt; mit Bestätigung (0,6–2 %) 1.200–2.900 € ([Sparkasse](https://www.sparkasse.de/fk/ratgeber/internationalisierung/absicherung-exportgeschaeft.html)) | lohnt erst ab ~20.000–30.000 €. Engpass ist die Linie: Neugründungen brauchen meist 100 % Bardeckung [unbelegt]. Viele Dokumentensätze haben Fehler | ab erster Kettenlieferung |
 | Dokumenteninkasso | günstiger als ein Akkreditiv | Bank prüft nicht und haftet nicht | bekannte Partner |
 | **Warenkreditversicherung** | Mindestprämie ~2.000–2.500 €/Jahr oder ~0,3–0,5 % vom versicherten Umsatz; Einzellimit-Modelle 2,5–2,85 % im Jahr auf das Limit | unter 1 Mio. € Umsatz teuer. Limits auf kleine Firmen in Türkei, Zentralasien, VAE oft gar nicht [unbelegt]. Vorher Probe-Limits für die wichtigsten Abnehmer anfragen | ab Zahlungsziel |
-| **Handelsfinanzierer** | Fonds zielen auf 7–10 % im Jahr ([Horizon Capital](https://horizoncap.ch/our-funds/)); ohne Linie ~3 % je Quartal | nur wenn die Spanne es trägt (14.4) | laufende Kette |
+| **Handelsfinanzierer** | Fonds zielen auf 7–10 % im Jahr ([Horizon Capital](https://horizoncap.ch/our-funds/)); ohne Linie ~3 % je Quartal | nur wenn die Spanne es trägt (15.4) | laufende Kette |
 | Factoring / Einkaufsfinanzierung | Factoring 0,5–2,5 % der Rechnung plus Zinsen | braucht versicherbare Abnehmer. Fintechs nicht als tragende Säule (Stenn, Kimura) | später |
 | **Banken zum Ansprechen** | Hausbank mit Auslandsabteilung (Sparkasse/Landesbank, Commerzbank, Volksbank/DZ BANK); LBBW (Büro Istanbul); ODDO BHF; DenizBank AG Wien (Rohstoff-Handelsfinanzierung); Akbank AG, İşbank AG, Oyak Anker Bank (Frankfurt) | Banken ziehen sich seit 2020 aus der Finanzierung kleiner Rohstoffhändler zurück. **Kein Beleg, dass eine dieser Banken neu gegründete kleine Metallhändler annimmt** | vor Gründung anfragen |
 | **D&O-Versicherung** | ~700–1.600 € netto/Jahr für 1 Mio. € Deckung, plus 19 % | wegen § 18 AWG und Geschäftsführerhaftung sinnvoll | ab Gründung |
@@ -750,9 +750,9 @@ Alle Zahlen aus Snippets. **[unbelegt]** = Fachwissen ohne Quelle.
 
 ---
 
-## 17. Förderung
+## 18. Förderung
 
-### 17.1 Der Grundsatz
+### 18.1 Der Grundsatz
 **Reiner Handel bekommt nur Kredite, Bürgschaften, Beratung und Marktzugang.** Fast alle Zuschüsse und Stipendien verlangen ein innovatives Vorhaben mit eigener Entwicklung. Gefördert wird das Projekt, nicht das Etikett.
 
 Das neue Modell hilft hier: Die **Verfahrensentwicklung** (Veredelung) ist echte Entwicklung. Sie passt viel besser zu EXIST, Forschungszulage und ZIM als das alte Handelsmodell. Trotzdem bleibt die Trennung:
@@ -765,7 +765,7 @@ Das neue Modell hilft hier: Die **Verfahrensentwicklung** (Veredelung) ist echte
 
 Der Chemiker trägt den Technologie-Teil glaubwürdig (Fach, Institutsbezug).
 
-### 17.2 Zeitfalle: vor der Gründung klären
+### 18.2 Zeitfalle: vor der Gründung klären
 EXIST-Gründungsstipendium und Landesstipendien sind für die Zeit **vor oder ganz am Anfang** der Gründung gedacht. Das Stipendium in Schleswig-Holstein verlangt den Antrag **vor Vorhabensbeginn**. **Wie EXIST den Antrag im Verhältnis zur Firmengründung regelt, konnte die Recherche nicht prüfen** (Handbuch 08/2026 nicht abrufbar; Beraterseiten sagen nur, das Unternehmen dürfe während der Förderung gegründet werden).
 
 Folge: **Erst klären, dann gründen.** Ist die GmbH schon gegründet und tätig, kann der Weg zu diesen Stipendien zu sein. Zu klären mit dem Gründungsbüro der Hochschule oder des Instituts, dem Projektträger Jülich und der Landesförderstelle (WTSH bzw. IFB Hamburg):
@@ -774,7 +774,7 @@ Folge: **Erst klären, dann gründen.** Ist die GmbH schon gegründet und tätig
 3. Reicht unser Entwicklungsanteil als „innovativ und wissensbasiert“? Wenn nein: kein Antrag.
 4. Wem gehören Ergebnisse aus einem geförderten Projekt am Institut?
 
-### 17.3 Programme
+### 18.3 Programme
 | Programm | Betrag | Bedingung | Wann beantragen |
 |---|---|---|---|
 | **EXIST-Gründungsstipendium** (Bund) | 2.500 €/Monat (Abschluss) bzw. 3.000 €/Monat (Promovierte), 12 Monate, bis 3 Personen; Sachmittel bis 30.000 € im Team; Coaching 5.000 € ([Förderdatenbank](https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Bund/BMWi/exist-gruendungsstipendium.html)) | innovatives, technologie- oder wissensbasiertes Vorhaben; Antrag über eine Hochschule. Der Chemiker zählt ohne abgeschlossene Promotion als Absolvent (2.500 €) | **Zeitpunkt zur Gründung ungeprüft – VOR der Gründung klären** |
@@ -804,7 +804,7 @@ Folge: **Erst klären, dann gründen.** Ist die GmbH schon gegründet und tätig
 
 ---
 
-## 18. Finanzierung in Stufen
+## 19. Finanzierung in Stufen
 
 | Stufe | Woher | Wofür | Voraussetzung |
 |---|---|---|---|
@@ -813,7 +813,7 @@ Folge: **Erst klären, dann gründen.** Ist die GmbH schon gegründet und tätig
 | 3 | **Forschungszulage, ZIM, DBU, EXIST** | Verfahrensentwicklung, Software | echtes, abgegrenztes Entwicklungsprojekt |
 | 4 | **Geld des Käufers:** Akkreditiv, Vorkasse, kurze Zahlungsziele | Probe-Lieferung, erste Kettenlieferungen | Rahmenvertrag, unabhängige Prüfung |
 | 5 | KfW StartGeld + Bürgschaftsbank über die Hausbank | Umlaufkapital, Pilotmenge | Entscheidung in Woche 12 bestanden; persönliche Haftung bedacht |
-| 6 | **Handelsfinanzierer** je Lieferung (7–10 % im Jahr und mehr) | laufende Kette | **nur wenn die Spanne die Finanzierung trägt** (14.4) |
+| 6 | **Handelsfinanzierer** je Lieferung (7–10 % im Jahr und mehr) | laufende Kette | **nur wenn die Spanne die Finanzierung trägt** (15.4) |
 | 7 | **Investoren / Family Offices** (DE, Schweiz, Golf, Türkei) über Projektgesellschaft: einzelne Lieferung → laufende Kette → Darlehen an den Erzeuger gegen langjährige Abnahme (6.4) | große Ketten, Veredelung beim Erzeuger | Verträge auf beiden Seiten; für Stufe „laufende Kette“ 3–6 saubere Lieferungen; Struktur vom Anwalt geprüft |
 | 8 | Strategische Partner, EIC, KfW-Rohstofffonds (Beteiligung an Projekten, nicht an Handel oder Lager) | eigenes Labor, eigene Veredelung, Recycling-Anlage | Jahr 5+ |
 
@@ -821,14 +821,14 @@ Investoren wollen sehen: belegte Lieferungen mit Nachkalkulation, feste Käufer,
 
 ---
 
-## 19. Fahrplan
+## 20. Fahrplan
 
-### 19.1 Die ersten 90 Tage (nebenberuflich)
+### 20.1 Die ersten 90 Tage (nebenberuflich)
 | Woche | Was | Ergebnis |
 |---|---|---|
-| 1–2 | **Zuerst klären:** Institut (Laborerlaubnis, Nebentätigkeit, Erfindungsrechte); Gründungsbüro (EXIST und andere Förderung, Fragen aus 17.2) | Klarheit, ob und wie wir starten dürfen |
+| 1–2 | **Zuerst klären:** Institut (Laborerlaubnis, Nebentätigkeit, Erfindungsrechte); Gründungsbüro (EXIST und andere Förderung, Fragen aus 18.2) | Klarheit, ob und wie wir starten dürfen |
 | 1–4 | **10 Käufer** anschreiben (je Kandidat 2–3): Spezifikation, Preis, Abschlag für Ware unter Spezifikation, Interesse an neuer Quelle | echte Preise und Abschläge |
-| 3–8 | **10 Erzeuger** anschreiben (Almalyk, tadschikische und türkische Antimon-Erzeuger, türkische Wolfram- und Bergbaufirmen u. a.): Probe und Analysezertifikat. Jeden vorher prüfen (Abschnitt 11) | 3–5 Proben |
+| 3–8 | **10 Erzeuger** anschreiben (Almalyk, tadschikische und türkische Antimon-Erzeuger, türkische Wolfram- und Bergbaufirmen u. a.): Probe und Analysezertifikat. Jeden vorher prüfen (Abschnitt 12) | 3–5 Proben |
 | 6–12 | Analyse der Proben, Lücke zur Spezifikation, erste Laborversuche | 1–2 Stoffe, bei denen Veredelung machbar ist |
 | 12 | **Entscheidung:** Welche Kette bauen wir zuerst? | ein Ziel-Stoff, ein Erzeuger, ein Käufer |
 
@@ -838,7 +838,7 @@ Investoren wollen sehen: belegte Lieferungen mit Nachkalkulation, feste Käufer,
 
 **Nebenbei, ohne Kosten:** Anlaufstelle Rohstoffe und Auslandshandelskammern nach Erzeugern fragen; zwei bis drei Banken fragen, ob sie die Firma annehmen würden; Partnervertrag entwerfen.
 
-### 19.2 Monat 4–24
+### 20.2 Monat 4–24
 | Zeit | Was | Ziel [A] |
 |---|---|---|
 | Monat 4–6 | Je nach Antwort der Förderstellen: Stipendium beantragen **oder** GmbH/UG gründen; EORI; Compliance-Regelwerk (2 Seiten); Prüfwerkzeug; Versicherungen; Los-Akte als Vorlage | handlungsfähig |
@@ -846,11 +846,11 @@ Investoren wollen sehen: belegte Lieferungen mit Nachkalkulation, feste Käufer,
 | Monat 4–12 | Erste bezahlte Dienste (6.3) und kleine Abschlüsse, soweit Zeit bleibt; Dokumentenprüfung intern testen | erste Einnahmen und Referenzen |
 | Monat 6–12 | Erster Förderantrag für die Entwicklung (Forschungszulage-Bescheinigung, ZIM-Studie oder DBU) | Zusage oder klare Absage |
 | Monat 9–15 | Rahmenvertrag mit dem Käufer; erste regelmäßige Lieferungen; Finanzierung über Akkreditiv oder Handelsfinanzierer; erster Investor für eine einzelne Lieferung | 100.000–300.000 € im Monat |
-| Monat 12–24 | Zweite Kette; türkische Firma gründen, wenn eine Kette außerhalb der EU konkret ist (İMMİB, Substanz vor Ort); Family Office finanziert den Ausbau (Geldgeber finanziert Erzeuger oder Ware, wir halten den Liefervertrag); MMTA-Antrag; Registrierung beim EU-Rohstoff-Mechanismus | zwei Ketten; Vollzeit nach Kriterium aus 14.5 |
+| Monat 12–24 | Zweite Kette; türkische Firma gründen, wenn eine Kette außerhalb der EU konkret ist (İMMİB, Substanz vor Ort); Family Office finanziert den Ausbau (Geldgeber finanziert Erzeuger oder Ware, wir halten den Liefervertrag); MMTA-Antrag; Registrierung beim EU-Rohstoff-Mechanismus | zwei Ketten; Vollzeit nach Kriterium aus 15.5 |
 
 Reisen (Usbekistan, Tadschikistan, Nordafrika) erst, wenn ein Erzeuger Proben geschickt hat und der Verkaufsweg bestätigt ist.
 
-### 19.3 Jahr 3–5
+### 20.3 Jahr 3–5
 - 3–5 Ketten, zusammen 1–5 Mio. € im Monat [A].
 - Eigene Veredelung oder eigenes Labor für die wichtigsten Schritte; erstes Patent.
 - Türkische Firma aktiv: Ketten zwischen Drittländern, Lohnveredelung, Delegationsreisen (DEİK/TİM).
@@ -860,7 +860,7 @@ Reisen (Usbekistan, Tadschikistan, Nordafrika) erst, wenn ein Erzeuger Proben ge
 - Rahmenvertrag für Lohnrecycling mit 1–2 Recyclern; Future Minerals Forum Riad.
 - Erste Mitarbeiter (Labor, Abwicklung).
 
-### 19.4 Jahr 5–10
+### 20.4 Jahr 5–10
 - Einzelne Ketten erreichen 1–5 Mio. € im Monat [A].
 - Eigene Anlage für Veredelung oder Vorbehandlung (DE oder türkische Freizone); ggf. Entsorgungsfachbetrieb.
 - Eigenes Labor mit ISO/IEC 17025 für 1–2 Verfahren.
@@ -868,7 +868,7 @@ Reisen (Usbekistan, Tadschikistan, Nordafrika) erst, wenn ein Erzeuger Proben ge
 - Software als eigenes Produkt oder eigene Tochter – nur wenn zahlende Kunden da sind.
 - Rücknahme-Verträge für Elektrolyseure (Iridium) vor der Welle ab etwa 2030.
 
-### 19.5 Jahr 10+
+### 20.5 Jahr 10+
 - Beteiligungen an Veredelungs- und Recyclinganlagen und an kleinen Projekten in Zentralasien, der Türkei, Nordafrika.
 - Lizenzen auf eigene Verfahren.
 - Mehrere Standorte, zweite Führungsebene, Gesellschafterstruktur für die Nachfolge.
@@ -876,7 +876,7 @@ Reisen (Usbekistan, Tadschikistan, Nordafrika) erst, wenn ein Erzeuger Proben ge
 
 ---
 
-## 20. Entwicklungsstufen über 20–30 Jahre
+## 21. Entwicklungsstufen über 20–30 Jahre
 
 | Zeitraum | Stufe | Was dazukommt | Messlatte [A] |
 |---|---|---|---|
@@ -889,7 +889,7 @@ Reisen (Usbekistan, Tadschikistan, Nordafrika) erst, wenn ein Erzeuger Proben ge
 
 ---
 
-## 21. Rollen
+## 22. Rollen
 
 | Ikrom (kaufmännisch) | Partner (Chemiker) |
 |---|---|
@@ -905,7 +905,7 @@ Jede Freigabe eines Geschäfts braucht **beide** Unterschriften.
 
 ---
 
-## 22. Risiken
+## 23. Risiken
 
 | Risiko | Antwort |
 |---|---|
@@ -922,10 +922,10 @@ Jede Freigabe eines Geschäfts braucht **beide** Unterschriften.
 | Preisaufschläge fallen (Stichtage 10. und 27.01.2027) | Marge aus Arbeit, nicht aus Preis; mehrere Stoffe |
 | **Abhängigkeit von einer Kette, einem Erzeuger, einem Käufer** | zweite Kette ab Monat 12–24; Dienste als zweites Standbein |
 | **Bank nimmt uns nicht oder kündigt** | vor Gründung mehrere Banken anfragen; saubere Akten; kein Bargeld |
-| **Stipendium verpasst, weil zu früh gegründet oder begonnen** | Abschnitt 17.2: erst klären |
+| **Stipendium verpasst, weil zu früh gegründet oder begonnen** | Abschnitt 18.2: erst klären |
 | **Förderantrag überdehnt** (Handel als Forschung) | strikte Trennung; nur echte Entwicklung beantragen |
 | **Ausfuhrverbot oder -zoll über Nacht** (VAE 2026: eine Woche Vorlauf) | Regeln je Land und HS-Code schriftlich; nicht auf ein Land allein bauen |
-| **Sanktionsverstoß, Bankkündigung** | Abschnitt 11; Freigabe durch zwei Personen; im Zweifel nein |
+| **Sanktionsverstoß, Bankkündigung** | Abschnitt 12; Freigabe durch zwei Personen; im Zweifel nein |
 | Exportkontrolle (Rhenium, Hafnium, hochreine Ware; Dual-Use-Liste 2025) | BAFA-Prüfung vor jedem Export; Nuklearbezug tabu |
 | Türkei-Struktur steuerlich falsch | Steuerberater DE–TR vor Gründung; Substanz in der Türkei |
 | Betrug, gefälschte Dokumente | eigene Probe, Siegel, Schiedslabor, Software-Abgleich, keine Vorkasse an Unbekannte |
@@ -938,7 +938,7 @@ Jede Freigabe eines Geschäfts braucht **beide** Unterschriften.
 
 ---
 
-## 23. Offene Punkte, die nur echte Anfragen klären
+## 24. Offene Punkte, die nur echte Anfragen klären
 
 Die Recherche kommt hier nicht weiter. Diese Punkte entscheiden über die Zahlen im Plan.
 
@@ -953,7 +953,7 @@ Die Recherche kommt hier nicht weiter. Diese Punkte entscheiden über die Zahlen
 | 7 | **Dual-Use-Einstufung der veredelten Ware** | BAFA, Anwalt | Export und Haftung |
 | 8 | **UzEx / Almalyk:** Werden Rhenium, Tellur, Selen an Ausländer verkauft? Preisformel, Mindestmenge, Exportzoll | UzKTM, lokaler Broker, Kammer | Kandidaten 1 und 3 |
 | 9 | **Auszahlungssätze, Gebühren, Mindestmengen, Zahlungsfristen der Raffinerien und Hütten** (Umicore, Heraeus, Materion, Indium Corp, Taniobis, H.C. Starck Tungsten, Wolfram Bergbau und Hütten, GTP, GaRefine) | Einkauf der Firmen | ohne sie ist jede Marge geraten |
-| 10 | **Bank:** Nimmt sie eine neue kleine Firma im Metallhandel an? Bedingungen für Akkreditiv und Linie? | 3–4 Banken aus Abschnitt 16 | ohne Konto kein Geschäft |
+| 10 | **Bank:** Nimmt sie eine neue kleine Firma im Metallhandel an? Bedingungen für Akkreditiv und Linie? | 3–4 Banken aus Abschnitt 17 | ohne Konto kein Geschäft |
 | 11 | **Versicherung:** Haftpflicht für Beratung, Gutachten und Probenahme; Transportdeckung für Re/Ge/Ga/Ta; Kreditlimits auf unsere Abnehmer | Makler | Risiko je Auftrag und Sendung |
 | 12 | **Preise für Dienste:** Zahlungsbereitschaft für die Pakete aus 6.3; Kosten RMI-Audit | erster bezahlter Auftrag, RMI | Cashflow im Aufbau |
 | 13 | **Lohnlabor:** Preise für Re, Ge, Ga, Te, Sb in schwieriger Matrix; Reinheiten 4N–5N | 3 Labore | Kosten je Probe |
@@ -970,11 +970,11 @@ Die Recherche kommt hier nicht weiter. Diese Punkte entscheiden über die Zahlen
 - [ ] 10 Käufer, dann 10 Erzeuger anschreiben (Punkte 1, 2).
 - [ ] Erstgespräch beim Anwalt: Erfindungsrechte, Exklusivvertrag, Beratungshaftung, Sanktionen.
 - [ ] Partnervertrag mit Regel für Erfindungen und Patente.
-- [ ] Woche 12: Entscheidung nach dem Kriterium aus 19.1.
+- [ ] Woche 12: Entscheidung nach dem Kriterium aus 20.1.
 
 ---
 
-## 24. Fazit
+## 25. Fazit
 
 Der Wert dieser Firma liegt nicht in einem Metall und nicht in der Vermittlung. Er liegt darin, **Ware, die knapp an der Spezifikation vorbeigeht, verkaufsfähig zu machen** – und dafür den Liefervertrag zu bekommen. Daraus entstehen wenige, große Lieferketten, die uns gehören. Kleine Abschlüsse und Dienste bezahlen den Aufbau. Investoren finanzieren die Ware. Software und Nachweise halten die Ketten sauber.
 
