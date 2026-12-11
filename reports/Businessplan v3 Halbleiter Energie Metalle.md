@@ -1,183 +1,223 @@
-# Businessplan v3 – Handelshaus für Halbleiter- und Energiemetalle
+# Businessplan v3 – Handelshaus für Halbleiter- und Energiemetalle (Deutschland + Türkei)
 
 _Stand 11.12.2026 · Claude · ersetzt Businessplan v2 (PDF vom 10.12.) · Grundlage: `Ergebnisse/2026-12-11-kritische-metalle-fokus.md`._
-_[A] = Annahme oder Schätzung, vor Verwendung gegenüber Investoren prüfen. Keine Rechts- oder Steuerberatung._
+_[A] = Annahme oder Schätzung, vor Verwendung gegenüber Investoren prüfen. **Keine Rechts- oder Steuerberatung** – Abschnitte 5–7 sind die Fragenliste für Anwalt und Steuerberater._
 
 ---
 
-## 1. Ziel in einem Satz
-Wir bauen ein internationales Handelshaus für **Spezial- und Sekundärmetalle der Halbleiter- und Energieindustrie** auf, das in 18–24 Monaten so viel Rohertrag bringt, dass **jeder Gründer 2.000 € netto im Monat** bekommt und beide ihren Hauptjob verlassen können.
+## 1. Worum es geht
+Ikrom und sein Partner (Chemiker) bauen ein **Handelshaus für Spezial- und Sekundärmetalle der Halbleiter- und Energieindustrie** auf, mit zwei Standbeinen: einer **deutschen Firma** für alles, was mit der EU zu tun hat, und einer **türkischen Firma** für den Handel zwischen Zentralasien, Türkei, Nahost und Asien.
+
+**Anspruch:** nischig, zukunftssicher, durch KI nicht ersetzbar – ein Geschäft, das 20–30 Jahre trägt.
 
 ## 2. Die Nische
-**Was wir machen:** Wir beschaffen, prüfen, sortieren und verkaufen Metalle, die für Chips, Stromnetze, Batterien und Rüstung knapp sind und deren Preis in Europa wegen Chinas Exportlizenzen deutlich über dem Weltmarkt liegt.
+**Was wir machen:** Wir beschaffen, prüfen, sortieren und verkaufen Metalle, die für Chips, Stromnetze, Kraftwerke, Batterien und Rüstung knapp sind und deren Preis in Europa wegen Chinas Exportlizenzen über dem Weltmarkt liegt.
 
-**Was wir nicht machen:** Massenmetalle (Kupfer, Aluminium, Lithium, Kobalt, Graphit), Bergbau, eigene Raffinerie, Ware ohne sauberen Herkunftsnachweis.
+**Was wir nicht machen:** Massenmetalle (Kupfer, Aluminium, Lithium, Kobalt, Graphit), Bergbau, Ware ohne sauberen Herkunftsnachweis.
 
-**Unser Kern – vier Metalle:**
-
-| Metall | Wofür | Warum jetzt | Wie wir einsteigen |
+| Kern-Metall | Wofür | Warum jetzt | Einstieg |
 |---|---|---|---|
-| **Wolfram / Hartmetall** | Werkzeuge, Rüstung, Energie-Bohrtechnik, Chips (Kontakte) | Preis seit Anfang 2025 ca. ×6; westliche Preise ~3,7× China | **Hartmetallschrott** bei Zerspanungsbetrieben sammeln, sortieren, an Hütten verkaufen |
-| **Germanium** | Glasfaser, Infrarot-Optik, Chips, Solar im All | Rotterdam 8.000–10.000 $/kg, ~3× China | Produktionsschrott (Optik, Wafer) aufkaufen → Recycler |
-| **Gallium** | Leistungshalbleiter (GaN) für E-Autos, Ladegeräte, 5G, LEDs | Rotterdam 2.100–3.050 $/kg, 5–10× China | GaAs-/GaN-Schrott aus Fertigung → Recycler (Umicore, GaRefine u. a.) |
-| **Rhenium** | Turbinenschaufeln (Kraftwerke, Luftfahrt), Katalysatoren | höchster Wert je kg (~2.600 $/kg Pellets 2025, USGS) | Superlegierungs-Schrott + Primärware Zentralasien |
+| **Wolfram / Hartmetall** | Werkzeuge, Rüstung, Energie-Bohrtechnik, Chips | Preis seit Anfang 2025 ca. ×6; westliche Preise ~3,7× China | Hartmetallschrott sammeln, sortieren, an Hütten verkaufen |
+| **Germanium** | Glasfaser, Infrarot-Optik, Chips, Solar | Rotterdam 8.000–10.000 $/kg, ~3× China | Produktionsschrott → Recycler |
+| **Gallium** | Leistungshalbleiter (GaN) für E-Autos, Netze, 5G | Rotterdam 2.100–3.050 $/kg, 5–10× China | GaAs-/GaN-Schrott → Recycler |
+| **Rhenium** | Turbinen (Kraftwerke, Luftfahrt), Katalysatoren | höchster Wert je kg | Superlegierungs-Schrott + Primärware Zentralasien |
 
-**Nebenbei (nur wenn es sich ergibt):** Indium aus ITO-Schrott, Dysprosium/Terbium, Antimon aus Tadschikistan.
+**Nebenbei:** Indium (ITO-Schrott), Dysprosium/Terbium, Antimon aus Tadschikistan.
 
-**Warum Schrott und Recycling zuerst:**
-- Ware liegt **in Deutschland und der EU**: kein Import, kein Sanktionsrisiko, schnelle Abwicklung.
-- Der Wert hängt an der **Zusammensetzung**, und genau die misst unser Chemiker. Wer Sorte, Kobaltgehalt oder Legierung falsch einschätzt, verliert heute viel Geld. Wir nicht.
-- Europa recycelt Gallium fast gar nicht (~0 %) und Germanium kaum (~2 %); in EU-Rückständen stecken jährlich rund 30 t Gallium und 48 t Germanium.
+**Warum Schrott und Recycling zuerst:** Ware liegt in der EU (kein Importrisiko), der Wert hängt an der Zusammensetzung (genau die misst der Chemiker), und Europa recycelt Gallium (~0 %) und Germanium (~2 %) kaum.
 
-## 3. Warum wir
-| Stärke | Nutzen |
+## 3. Warum das 20–30 Jahre trägt
+
+### 3.1 Die Nachfrage bleibt
+- **Elektrifizierung** (Netze, E-Autos, Wärmepumpen), **Rechenzentren und Chips** (auch für KI), **Rüstung** und **Luftfahrt** wachsen über Jahrzehnte.
+- Europa will weg von China (EU Critical Raw Materials Act: Ziele bis 2030, Recyclingquote 25 %). Das ist Politik für eine Generation, nicht für ein Jahr.
+- **Recycling wird Pflicht und Standard** – Sekundärmetalle sind das Feld, das in 20 Jahren größer ist als heute.
+
+### 3.2 Wir hängen nicht an einem Metall
+Preise einzelner Metalle schwanken stark (Antimon −70 % in einem Jahr). Deshalb ist unser eigentliches Kapital **nicht ein Metall, sondern vier Fähigkeiten**, die für jedes Metall gelten:
+1. **Analytik** – wissen, was in der Ware steckt
+2. **Compliance** – sauberer Herkunftsnachweis, Sanktionen, Exportkontrolle
+3. **Netzwerk** – Lieferanten und Käufer in EU, Türkei, Zentralasien, Nahost
+4. **Zwei Standorte** – EU und Drittländer aus einer Hand
+
+Wenn ein Metall uninteressant wird, wechseln wir zum nächsten (z. B. Seltene Erden, Platingruppenmetalle, Niob), ohne das Haus umzubauen.
+
+### 3.3 Warum KI uns nicht ersetzt
+| Was KI kann | Was KI nicht kann – und wir machen |
 |---|---|
-| **Eigener Chemiker** (Doktorand, Analytik) | Vorsortierung, Prüfung von Analysezertifikaten, Probenahme – Marge statt Streit über Analysen |
-| **Drei Pässe: Deutsch, Türkisch, Afghanisch** | Deutsch: Banken, EU-Kunden. Türkisch: eigene Firma in der Türkei, Zugang zu türkischen Bergbau-Ausschreibungen (nur für Türken/türkische Firmen). Sprachen und Netzwerk Richtung Zentralasien |
-| **Klein und schnell** | Kilogramm- und Teilladungen, die Großhändler links liegen lassen |
+| Preise beobachten, Listen abgleichen, Texte schreiben | Probe vor Ort ziehen, Ware anfassen, Fälschung erkennen |
+| Sanktionslisten durchsuchen | Haftung übernehmen, Verträge unterschreiben, für Qualität geradestehen |
+| Märkte analysieren | Vertrauen zu Lieferanten in Usbekistan oder Irak aufbauen, in deren Sprache |
+| | Lizenzen, Anzeigen, Genehmigungen halten |
 
-## 4. So läuft ein Deal
-```
-Lieferant (Betrieb mit Schrott / Produzent)
-   │  1. Probe nehmen (Chemiker), Vor-Analyse
-   ▼
-WIR: Angebot an Käufer mit Analysewerten  ──► Käufer bestätigt Preis (Bestellung)
-   │  2. erst jetzt einkaufen (Back-to-Back, Preis fix)
-   ▼
-Sortieren / bündeln / verpacken → unabhängige Prüfung bei größeren Partien
-   │  3. Lieferung an Hütte / Recycler
-   ▼
-Käufer zahlt nach Wiegen + Analyse  →  Marge bleibt bei uns
-```
-**Regeln:** Erst Käufer, dann Einkauf. Kein Lager auf Verdacht. Nie Vorabgebühren. Keine Barzahlung über 10.000 €.
+**KI ist bei uns Werkzeug, nicht Konkurrenz:** automatische Sanktionsprüfung, Preis-Monitoring, Dokumente, Lieferketten-Nachweise. Das macht uns schneller als klassische Händler.
 
-## 5. Kunden und Lieferanten
-| Seite | Wer | Beispiele |
+### 3.4 Entwicklung über die Jahre
+| Zeitraum | Stufe | Was dazukommt |
 |---|---|---|
-| Lieferanten Phase 1 (DE/EU) | Zerspanungs- und Werkzeugbetriebe, Werkzeugschleifereien, Optik- und Halbleiterfertigung, Kraftwerks- und Turbinenservice | regional starten (Raum der Gründer), dann DACH |
-| Lieferanten Phase 2+ | Schrotthändler Türkei, Irak, Nordafrika; Produzenten Usbekistan/Kasachstan (Rhenium) | über türkische Firma |
-| Käufer | Wolfram-Hütten, Recycler, Metallhändler | H.C. Starck Tungsten, Plansee, Wolfram Bergbau und Hütten (AT); Umicore, Indium Corporation; GaRefine (SK); Händler wie Traxys, Tradium |
+| Jahr 1–2 | **Händler** | Schrott und Spezialmetalle, Back-to-Back, Track Record |
+| Jahr 3–5 | **Aufbereiter** | eigenes Labor, Sortier- und Vorbehandlungsanlage, feste Abnahmeverträge |
+| Jahr 5–10 | **Lieferkettenpartner** | langfristige Verträge mit Hütten/Industrie, Beteiligungen an Recycling-Projekten, Investoren je Projekt |
+| Jahr 10+ | **Rohstoffhaus** | eigene Sachwerte (Anlagen, Beteiligungen), mehrere Standorte, zweite Generation Mitarbeiter |
 
-## 6. Firmenstruktur
-| Stufe | Firma | Wann | Zweck |
-|---|---|---|---|
-| 1 | **UG oder GmbH in Deutschland**, 50/50, Gesellschaftervertrag mit Rollen und Ausstiegsregeln | Monat 1–2 | Einkauf/Verkauf in DE/EU, Bankkonto, Kunden |
-| 2 | **Ltd. Şti. in der Türkei** (Mindestkapital 50.000 TRY) | ab Monat 9–12, wenn Importe laufen | Transithandel Zentralasien/MENA (95 % Steuerabzug auf Transitgewinne seit 2026), Mittlerer Korridor, türkische Bergbau-Ausschreibungen |
-| später | Projektgesellschaft je großem Deal | ab Investoren | Investoren finanzieren eine konkrete Lieferung |
+## 4. Zwei Firmen: was läuft wo
 
-**Vor der türkischen Firma klären:** deutsche Hinzurechnungsbesteuerung (Steuerberater), Russland-Klausel in Verträgen, Bankverbindung.
+### 4.1 Grundregel
+- **Deutsche Firma (GmbH):** Alles, was **in der EU gekauft, in die EU eingeführt oder aus der EU ausgeführt** wird.
+- **Türkische Firma (Ltd. Şti.):** Alles, was **zwischen Drittländern** läuft, und Geschäfte **in der Türkei selbst**.
 
-## 7. Zahlen
+### 4.2 Aufteilung der Deals
+| Deal | Läuft über | Warum |
+|---|---|---|
+| Schrott in DE/EU kaufen → an EU-Hütte/Recycler | **DE** | Abfallrecht EU, EU-Kunden, kein Zoll |
+| Import aus Zentralasien/Türkei → Verkauf in der EU | **DE** (Einführer) | Zoll, Konfliktmineralien, EU-Sorgfaltspflicht beim Einführer |
+| Export aus der EU in Drittländer (z. B. Rhenium, Germanium) | **DE** | Dual-Use-Genehmigung BAFA nur für EU-Ausführer |
+| Zentralasien → Türkei, Golf, Asien (Ware berührt EU nicht) | **TR** | Transithandel: 95 % Abzug auf Gewinne aus Ware, die nicht durch die Türkei läuft (Gesetz 7582, ab 2026) |
+| Türkischer Schrott → türkische oder Golf-Käufer | **TR** | lokaler Handel, Lira-Zahlungen |
+| Türkischer Schrott → EU-Käufer | **TR verkauft** an EU-Käufer oder an **DE** | je nach Käufer; zwischen beiden Firmen nur zu Marktpreisen (Verrechnungspreise) |
+| Türkische Bergbau-Ausschreibungen | **TR** | nur für Türken und türkische Firmen |
+| Investoren aus Golf/Asien | eher **TR** oder Projektgesellschaft | nach Prüfung durch Anwalt |
+| Investoren aus DE/EU | **DE** oder Projektgesellschaft | KWG/VermAnlG beachten |
 
-### 7.1 Was wir brauchen, damit jeder 2.000 € netto bekommt [A]
-| Posten | pro Monat |
+### 4.3 Wer führt was
+| | Deutsche Firma | Türkische Firma |
+|---|---|---|
+| Geschäftsführung | Ikrom (+ Partner) | **Chemiker** (türkischer Pass) + ggf. lokaler Geschäftsführer |
+| Sitz | Wohnort der Gründer | Istanbul oder Mersin (Hafen, Freihandelszone) |
+| Beteiligung | 50/50 | 50/50 direkt **oder** Tochter der deutschen Firma – Steuerberater entscheidet (Abschnitt 6) |
+| Gründung | Monat 1–2 | wenn die ersten Drittland-Deals konkret sind (ca. Monat 9–12) |
+
+## 5. Regeln in Deutschland (deutsche Firma)
+| Thema | Was gilt | Wann |
+|---|---|---|
+| Gründung | GmbH (25.000 € Stammkapital, 12.500 € einzahlen) oder UG; Handelsregister, Gewerbe, Transparenzregister | Monat 1 |
+| Zoll | EORI-Nummer | vor erstem Import/Export |
+| **Abfallrecht** | Händler/Makler von Abfällen: **Anzeige** (§ 53 KrWG); gefährliche Abfälle: **Erlaubnis** (§ 54 KrWG); Ausnahme, wenn Schrott als Nebenprodukt/Produkt gilt → klären | vor erstem Schrott-Deal |
+| Abfall über Grenzen | EU-Abfallverbringungsverordnung (neu: VO 2024/1157); grün gelistete Metallschrotte meist vereinfachtes Verfahren, Ausfuhr in Nicht-OECD-Länder eingeschränkt | vor erstem Export/Import von Schrott |
+| **Exportkontrolle** | EU-Dual-Use-VO 2021/821 + AWG/AWV; Genehmigung beim BAFA je nach Produkt und Form | vor jedem Export |
+| **Sanktionen** | EU-/UN-/US-Listen; Russland-Verordnung 833/2014 (keine russische Ware); bei Lieferung in die Türkei **„No-Russia-Klausel“** im Vertrag | jeder Deal |
+| Konfliktmineralien | VO 2017/821 für Wolfram, Tantal, Zinn, Gold über Mengenschwellen (Wolfram ab 250 t/Jahr) | ab Import großer Mengen |
+| Geldwäsche | Güterhändler nach GwG: Pflichten bei Bargeld ab 10.000 €; Bank verlangt KYC; Afghanistan auf EU-Hochrisikoliste | immer |
+| **Investoren** | Rückzahlbares Geld ohne BaFin-Erlaubnis = strafbar (§ 54 KWG); Nachrangdarlehen → VermAnlG; mehrere Investoren in einem Topf → ggf. KAGB | vor erstem Investor |
+| Steuern | Körperschaft- + Gewerbesteuer ~30 %; Umsatzsteuer, bei Schrott oft Reverse Charge (§ 13b UStG) | laufend |
+
+## 6. Regeln in der Türkei (türkische Firma)
+| Thema | Was gilt | Wann |
+|---|---|---|
+| Gründung | Ltd. Şti. (Mindestkapital 50.000 TRY) oder A.Ş. (250.000 TRY); Handelsregister (MERSİS), Steuernummer; Ausländer gleichgestellt; praktisch 2–4 Wochen | bei Bedarf |
+| Steuern | Körperschaftsteuer 25 %, Mindeststeuer 10 %; **Transithandel: 95 % Abzug** (100 % im Istanbul Finanzzentrum) – Zusammenspiel mit Mindeststeuer offen | laufend |
+| Freihandelszonen | Steuerbefreiung nur für Produktion; für Händler nur Zoll-/MwSt.-Vorteile; sinnvoll für Lager und Mischen | wenn Lager nötig |
+| Zollunion EU–TR | gilt für Industriewaren (Stahl/Kohle und Agrar ausgenommen); Warenverkehrsbescheinigung A.TR; viele Rohmetalle sind in der EU ohnehin zollfrei | Lieferungen in die EU |
+| Exportkontrolle TR | Ausfuhrsperre für kriegswichtige Güter nach Russland; türkische Exporteure brauchen Mitgliedschaft in einem Exporteurverband | vor erstem Export |
+| Schrott-Import TR | Einfuhr von Metallschrott in die Türkei ist genehmigungspflichtig [A, prüfen] | vor erstem Schrott-Import |
+| Devisen | Exporterlöse teilweise in Lira umtauschen (Regeln wechseln) [A, prüfen]; Lira-Risiko (Inflation ~28 % erwartet) | laufend |
+| Banken | US-Druck auf türkische Banken wegen Russland → strenge Prüfung; Akkreditive über große Banken | Kontoeröffnung |
+| Geldwäsche | MASAK-Pflichten | laufend |
+
+### Die drei Fallen zwischen beiden Firmen (Steuerberater muss klären)
+1. **Ort der Geschäftsleitung:** Werden beide Firmen faktisch aus Deutschland geführt, gilt die türkische Firma steuerlich als **deutsche** Firma. → Die Türkei braucht echte Substanz: Büro, Geschäftsführer vor Ort, Entscheidungen dort.
+2. **Hinzurechnungsbesteuerung (AStG):** Eine türkische Firma mit fast 0 % Steuer, die mit der deutschen Schwester oder deutschen Gesellschaftern handelt, kann in Deutschland nachbesteuert werden. → Handel der türkischen Firma mit Dritten, nicht im Kreis.
+3. **Verrechnungspreise:** Geschäfte zwischen DE und TR nur zu Marktpreisen, dokumentiert.
+
+## 7. Wirtschaftlichkeit [A]
+
+### 7.1 Ab wann trägt sich das Haus
+| Laufende Kosten pro Monat (deutsche Firma, mit zwei Gehältern) | ca. |
 |---|---|
-| 2 × Geschäftsführergehalt (~3.300–3.500 € brutto für ~2.000 € netto, inkl. Arbeitgeberanteil) | ~8.000 € |
-| Steuerberater, Versicherungen, Software, Telefon | ~600 € |
-| Fahrten, Reisen, Messen | ~800 € |
-| Analytik, Proben, Verpackung | ~500 € |
-| Puffer | ~600 € |
-| **Nötiger Rohertrag (Marge nach Fracht, Prüfung, Versicherung)** | **~10.500 €/Monat ≈ 125.000 €/Jahr** |
+| zwei Geschäftsführergehälter inkl. Nebenkosten | 8.000 € |
+| Steuerberater, Versicherungen, Software | 600 € |
+| Reisen, Messen | 800 € |
+| Analytik, Proben, Verpackung | 500 € |
+| Puffer | 600 € |
+| **Nötiger Rohertrag zum Vollzeit-Betrieb** | **~10.500 €/Monat ≈ 125.000 €/Jahr** |
 
-Ob Sozialversicherung anfällt, hängt bei 50/50-Gesellschaftern von der Satzung ab (Steuerberater).
+Bis dahin läuft das Geschäft nebenberuflich ohne Gehälter; dann reichen ~2.500 €/Monat Rohertrag für die Kosten.
 
-### 7.2 Wie viele Deals das sind [A]
-| Deal-Art | Größe | Warenwert | Rohertrag (Annahme) |
+### 7.2 Typische Deals
+| Deal | Größe | Warenwert | Rohertrag (Annahme) |
 |---|---|---|---|
-| Hartmetallschrott, regional gesammelt | 500 kg | ~15.000 € | 8–15 % → 1.200–2.250 € |
-| Hartmetallschrott, Teil-LKW | 2 t | ~60.000 € | 6–10 % → 3.600–6.000 € |
-| Germanium-/Galliumschrott | 20–50 kg | 20.000–80.000 € | 8–15 % → 1.600–12.000 € |
-| Rhenium (Schrott oder Primär) | 5–10 kg | 12.000–25.000 € | 8–12 % → 1.000–3.000 € |
+| Hartmetallschrott regional | 500 kg | ~15.000 € | 8–15 % |
+| Hartmetallschrott Teil-LKW | 2 t | ~60.000 € | 6–10 % |
+| Germanium-/Galliumschrott | 20–50 kg | 20.000–80.000 € | 8–15 % |
+| Rhenium | 5–10 kg | 12.000–25.000 € | 8–12 % |
+| Drittland-Deal über TR (ab Jahr 2) | Container | 100.000–500.000 € | 3–8 % |
 
-**Beispiel-Monat für das Ziel:** 1 Teil-LKW Hartmetall (~5.000 €) + 2 kleine Hartmetall-Partien (~3.000 €) + 1 Germanium- oder Galliumpartie (~3.000 €) ≈ **11.000 € Rohertrag**. Das entspricht ~150.000 € Umsatz im Monat bzw. ~1,8 Mio. € im Jahr.
+Die Margen sind **nicht belegt**. Sie werden im 90-Tage-Test (Abschnitt 10) durch echte Angebote ersetzt.
 
-**Wichtig:** Die Margen sind nicht belegt. Sie werden in den ersten 90 Tagen mit echten Angeboten ersetzt (Abschnitt 10).
-
-### 7.3 Drei Szenarien [A]
+### 7.3 Szenarien
 | | Jahr 1 | Jahr 2 | Jahr 3 |
 |---|---|---|---|
-| **Schwach** | 300 T€ Umsatz · 25 T€ Rohertrag · nebenberuflich | 900 T€ · 70 T€ · noch nebenberuflich | 1,5 Mio. € · 120 T€ · Ausstieg möglich |
-| **Mittel** | 600 T€ · 50 T€ | 1,8 Mio. € · 140 T€ · **Ausstieg** | 3,5 Mio. € · 280 T€ · erste Mitarbeiter |
-| **Stark** | 1,2 Mio. € · 100 T€ | 3 Mio. € · 240 T€ · Ausstieg | 6 Mio. € · 450 T€ · Türkei-Firma voll aktiv |
+| Schwach | 300 T€ Umsatz · 25 T€ Rohertrag | 900 T€ · 70 T€ | 1,5 Mio. € · 120 T€ |
+| Mittel | 600 T€ · 50 T€ | 1,8 Mio. € · 140 T€ | 3,5 Mio. € · 280 T€ |
+| Stark | 1,2 Mio. € · 100 T€ | 3 Mio. € · 240 T€ | 6 Mio. € · 450 T€ |
 
-### 7.4 Startkapital [A]
+### 7.4 Startkapital
 | Posten | Betrag |
 |---|---|
-| Gründung UG/GmbH, Notar, Gewerbe, Abfall-Anzeige | 1.000–3.000 € (GmbH: + 12.500 € Einlage) |
-| Erstberatung Anwalt (Abfall-/Außenwirtschafts-/Kapitalmarktrecht) + Steuerberater | 2.000–4.000 € |
-| Handgerät/Analysen, Proben, Behälter, Waage | 2.000–5.000 € (Leihgerät oder Institutslabor prüfen) |
-| **Umlaufkapital für erste Einkäufe** | 15.000–30.000 € |
-| **Summe** | **~20.000–40.000 €** |
-
-Das Umlaufkapital ist der Engpass. Wege: kleine Partien, schnelle Zahlung durch den Käufer (Hütten zahlen oft nach Wiegen und Analyse), Kontokorrent, private Darlehen von Gesellschaftern.
+| Gründung DE (inkl. 12.500 € GmbH-Einlage) | ~15.000 € |
+| Anwalt + Steuerberater (Erstberatung beide Länder) | 3.000–6.000 € |
+| Analytik, Behälter, Waage | 2.000–5.000 € |
+| Umlaufkapital erste Deals | 15.000–30.000 € |
+| Gründung TR (später) | ~3.000–5.000 € + 50.000 TRY Kapital |
+| **Summe Start (ohne TR)** | **~35.000–55.000 €** (mit UG statt GmbH ~12.500 € weniger) |
 
 ## 8. Finanzierung in Stufen
 | Stufe | Woher | Wofür | Voraussetzung |
 |---|---|---|---|
-| 1 | Eigenes Geld der Gründer | erste Deals, Track Record | – |
-| 2 | Bank (Kontokorrent), Gründungsstipendium/Förderung | Umlaufkapital | 3–6 saubere Abschlüsse |
-| 3 | **Handelsfinanzierer** (Trade-Finance-Fonds, Laufzeit 30–180 Tage, Zielrendite 7–10 %) | einzelne Lieferungen | Abnehmervertrag, Inspektion, Versicherung, Eigenanteil |
-| 4 | **Family Offices und private Investoren** (DE, Schweiz, Golf) über Projektgesellschaft je Deal | größere Partien, Rhenium/Germanium aus Zentralasien | 12 Monate Track Record, Anwalt hat Struktur geprüft |
+| 1 | Eigenes Geld | erste Deals | – |
+| 2 | Bank, Förderung | Umlaufkapital | 3–6 saubere Abschlüsse |
+| 3 | **Handelsfinanzierer** (30–180 Tage, Zielrendite 7–10 %) | einzelne Lieferungen | Abnehmervertrag, Inspektion, Versicherung, Eigenanteil |
+| 4 | **Family Offices und Investoren** (DE, Schweiz, Golf, Türkei) über Projektgesellschaft je Deal | große Partien, Drittland-Deals | 12 Monate Track Record, Anwalt hat Struktur geprüft |
+| 5 | Strategische Partner / staatliche Programme (z. B. KfW-Rohstofffonds, EU-Strategieprojekte) | eigene Aufbereitung, Labor | Stufe „Aufbereiter“ (Jahr 3–5) |
 
-**Rechtliche Grenze:** Rückzahlbares Geld von vielen Investoren ohne BaFin-Erlaubnis ist strafbar (§ 54 KWG). Projektgesellschaften nur mit wenigen professionellen Investoren und nach Prüfung durch den Anwalt.
+**Was Investoren sehen wollen:** belegte Abschlüsse, feste Käufer, Compliance-Ablauf, Eigenanteil der Gründer, Struktur zwischen DE und TR, die steuerlich hält.
 
-**Was Investoren sehen wollen:** belegte Abschlüsse mit Analyse und Zahlung, feste Käufer, Compliance-Ablauf, Eigenanteil der Gründer.
-
-## 9. Recht und Compliance (Pflicht vor dem ersten Deal)
-- **Abfallrecht:** Handel mit Schrott kann Anzeige als Händler/Makler von Abfällen erfordern (§ 53 KrWG), bei gefährlichen Abfällen Erlaubnis (§ 54 KrWG). Grenzüberschreitende Lieferungen: EU-Abfallverbringungsverordnung (grün gelistete Metallschrotte meist vereinfachtes Verfahren). → Anwalt/Behörde klären.
-- **Exportkontrolle/Dual-Use:** Prüfung je Produkt (u. a. Wolframpulver, Rhenium, Germanium/Gallium in bestimmten Formen).
-- **Sanktionen:** jeder Lieferant, Käufer, Spediteur, jede Bank gegen EU/UN/US-Listen; keine russische Ware; Russland-Klausel bei Lieferungen in die Türkei.
-- **Konfliktmineralien:** Wolfram/Tantal über Mengenschwellen (VO 2017/821).
-- **Geldwäsche:** keine Barzahlungen, Afghanistan aus dem Kerngeschäft heraushalten (EU-Hochrisikoliste); Bankgeschäfte über deutsche Pässe.
-- **Partner-Vertrag:** Rollen, Anteile, Zeitaufwand, Erlaubnis des Instituts für Nebentätigkeit des Chemikers, Umgang mit Institutslabor.
+## 9. Rollen
+| Ikrom (kaufmännisch) | Chemiker (technisch) |
+|---|---|
+| Lieferanten und Käufer, Verträge, Logistik, Finanzen, Investoren, deutsche Firma | Analytik, Sortierung, Spezifikationen, Qualität, Abfallthemen, **türkische Firma** |
 
 ## 10. Fahrplan
 
-### Die ersten 90 Tage (nebenberuflich, ~10–15 Std./Woche je Person)
+### Erste 90 Tage (nebenberuflich)
 | Woche | Was | Ergebnis |
 |---|---|---|
-| 1–2 | Partner-Vertrag, Anwalt + Steuerberater Erstgespräch, Firma anmelden | Firma, Konto, Abfall-Anzeige geklärt |
-| 2–4 | Käufer anfragen: Ankaufsspezifikationen und Preise (Hartmetall, Ge/Ga, Re) – Entwürfe liegen in `2026-12-11-tier1-spezifikationsanfragen.md` | echte Käuferpreise |
-| 3–6 | 30 Zerspanungsbetriebe und 10 Optik-/Halbleiterbetriebe in der Region ansprechen | Lieferantenpreise, Mengen |
-| 6–8 | **Spanne rechnen** aus echten Zahlen | Ja/Nein je Metall |
-| 8–12 | erste 2–3 kleine Hartmetall-Deals, Abläufe dokumentieren | erster Track Record |
+| 1–2 | Partner-Vertrag; Anwalt (Abfall-, Außenwirtschafts-, Kapitalmarktrecht) und Steuerberater mit **Fragenliste DE + TR** (Abschnitte 5–6) | Struktur steht |
+| 2–4 | deutsche Firma gründen, Abfall-Anzeige, EORI | handlungsfähig |
+| 2–6 | Käufer anfragen (Entwürfe: `2026-12-11-tier1-spezifikationsanfragen.md`); 30 Zerspanungsbetriebe + 10 Optik-/Halbleiterbetriebe ansprechen | echte Preise |
+| 6–8 | Spanne aus echten Zahlen rechnen | Ja/Nein je Metall |
+| 8–12 | erste 2–3 kleine Deals | Track Record |
 
-**Abbruch-Kriterium:** Zeigt sich nach 90 Tagen bei keinem Metall ein Rohertrag über 8 % nach allen Kosten, wird das Konzept geändert, bevor mehr Geld fließt.
+**Abbruch-Kriterium:** Unter 8 % Rohertrag nach allen Kosten bei allen vier Metallen → Konzept anpassen, bevor mehr Geld fließt.
 
 ### Monat 4–12
-- Regelmäßig 2–4 Deals im Monat, DACH-weit.
-- Erste Germanium-/Gallium-Partien an Recycler.
-- Bankkredit/Kontokorrent, Gespräche mit Handelsfinanzierern.
-- Reise Zentralasien (Usbekistan/Kasachstan) für Rhenium; türkische Firma vorbereiten.
+- 2–4 Deals im Monat in DACH; erste Germanium-/Galliumpartien.
+- Reise Zentralasien (Rhenium), Kontakte Türkei/Irak.
+- Türkische Firma vorbereiten, gründen, sobald der erste Drittland-Deal konkret ist.
 
-### Jahr 2
-- Türkische Firma aktiv: Schrott aus Türkei/Irak/Nordafrika, Transithandel.
-- Erste Projektgesellschaft mit Family Office für eine größere Lieferung.
-- **Ausstieg aus dem Hauptjob**, sobald: 6 Monate in Folge ≥ 10.500 € Rohertrag/Monat **und** 6 Monatsgehälter Reserve auf dem Konto.
+### Jahr 2–3
+- Türkische Firma aktiv: Drittland-Handel, Mittlerer Korridor.
+- Handelsfinanzierer und erste Projektgesellschaft mit Family Office.
+- Vollzeit, sobald 6 Monate in Folge ≥ 10.500 € Rohertrag und 6 Monate Reserve.
+- Eigenes Labor planen.
 
-### Jahr 3
-- Eigenes kleines Labor bzw. feste Laborpartnerschaft.
-- Langfristige Abnahmeverträge, erste Mitarbeiter.
+### Jahr 3–10
+Siehe Abschnitt 3.4: vom Händler zum Aufbereiter zum Lieferkettenpartner.
 
-## 11. Risiken und Antwort
+## 11. Risiken
 | Risiko | Antwort |
 |---|---|
-| Preisaufschläge fallen (Einigung USA–China, Stichtage 10. und 27.01.2027) | Back-to-Back, kein Lager, Preis bei Abschluss fixieren; Schrott-Geschäft lohnt auch ohne Extra-Aufschlag |
-| Margen kleiner als gedacht | 90-Tage-Test mit Abbruch-Kriterium |
-| Zu wenig Umlaufkapital | kleine Partien, schnelle Käuferzahlung, Stufen-Finanzierung |
-| Betrug, falsche Ware | eigene Probe, unabhängige Prüfung, nie Vorauszahlung an Unbekannte |
-| Konkurrenz (z. B. Abholdienste für Schrott) | Fokus auf schwer zu bewertende Sorten, die Analytik brauchen |
-| Wenig Zeit neben Hauptjob | feste Wochenstunden, klare Rollen, Fokus auf 4 Metalle |
-| Recht (Abfall, Kapitalmarkt, Sanktionen) | Anwalt vor erstem Deal und vor erstem Investor |
+| Preisaufschläge fallen (Einigung USA–China, Stichtage 10. und 27.01.2027) | Back-to-Back, kein Lager; Schrott-Geschäft lohnt auch ohne Extra-Aufschlag; mehrere Metalle |
+| Margen kleiner als gedacht | 90-Tage-Test |
+| Türkei-Struktur steuerlich falsch | Steuerberater mit DE-TR-Erfahrung vor Gründung; echte Substanz in TR |
+| Sanktionen/Banken (Türkei, Zentralasien, Afghanistan-Bezug) | Prüfung jedes Partners; keine russische Ware; Afghanistan nicht im Kerngeschäft |
+| Betrug, falsche Ware | eigene Probe, unabhängige Prüfung, keine Vorauszahlung an Unbekannte |
+| Lira | in USD/EUR handeln, Lira-Bestände klein halten |
+| Ein Metall bricht ein | vier Kern-Metalle, Fähigkeiten statt Einzelprodukt |
 
-## 12. Rollen
-| Ikrom (kaufmännisch) | Chemiker (technisch) |
-|---|---|
-| Lieferanten und Käufer finden, Verhandlung, Verträge, Logistik, Finanzen, Investoren, Compliance-Ablauf | Probenahme, Analysen, Sortierung, Prüfung von Zertifikaten, Spezifikationen, Qualitäts- und Abfallthemen, Ansprechpartner Türkei |
-
-## 13. Nächste Schritte (diese Woche)
-- [ ] Beide lesen diesen Plan und einigen sich auf Kern-Metalle und Zeitbudget
-- [ ] Termin Anwalt (Abfall-, Außenwirtschafts- und Kapitalmarktrecht) und Steuerberater
+## 12. Nächste Schritte
+- [ ] Beide lesen den Plan, einigen sich auf Kern-Metalle, Rollen, Zeitbudget
+- [ ] Anwalt + Steuerberater mit DE-TR-Erfahrung suchen, Fragenliste aus Abschnitt 5–6 mitnehmen
 - [ ] Partner-Vertrag aufsetzen lassen
 - [ ] Käuferanfragen freigeben → senden
-- [ ] Liste von 30 Betrieben mit Hartmetallschrott in der Region (Claude kann sie vorbereiten)
+- [ ] Liste von 30 Betrieben mit Hartmetallschrott in der Region
