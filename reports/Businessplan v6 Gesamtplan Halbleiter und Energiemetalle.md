@@ -26,6 +26,7 @@ _**Dieser Plan beschreibt keine Wege um Sanktionen herum.**_
 | **Vertrieb** | Ansprache von Käufern, Erzeugern und Investoren; Termine 2027; Netzwerk | 11 |
 | **Später** | Recycling: erst Kooperation, dann eigene Vorbehandlung, dann eigenes Verfahren | 9 |
 | **Struktur** | deutsche GmbH (EU, Entwicklung, Förderung) + türkische Ltd. Şti. (Drittländer; der Chemiker führt sie) | 13 |
+| **Qualifikation** | Weiterbildung der Gründer; Weg des Chemikers zum Patentanwalt und was das für die Firma heißt | 23 |
 
 **Wo:** EU, Türkei, Zentralasien, Golfstaaten, Asien, Nordafrika – alles, was legal ist.
 **Rote Linie:** keine Geschäfte mit Russland, Belarus, Iran oder anderen sanktionierten Ländern und Personen – auch nicht über die Türkei, Partner oder Provision. Afghanistan bleibt aus dem Kerngeschäft heraus (Abschnitt 12).
@@ -54,7 +55,7 @@ _**Dieser Plan beschreibt keine Wege um Sanktionen herum.**_
 ## 2. Das Geschäftsmodell
 
 ### 2.1 Warum es funktionieren kann
-- In Zentralasien, der Türkei und Nordafrika gibt es Erzeuger, deren Ware **knapp an der Spezifikation vorbeigeht**: zu viel Arsen, Blei oder Bismut, falsche Reinheit, schwankende Qualität. Westliche Käufer nehmen sie nicht oder nur mit Abschlag. **Das ist bisher eine Hypothese** (Abschnitt 24).
+- In Zentralasien, der Türkei und Nordafrika gibt es Erzeuger, deren Ware **knapp an der Spezifikation vorbeigeht**: zu viel Arsen, Blei oder Bismut, falsche Reinheit, schwankende Qualität. Westliche Käufer nehmen sie nicht oder nur mit Abschlag. **Das ist bisher eine Hypothese** (Abschnitt 25).
 - Große Händler lösen dieses Problem nicht. Sie handeln, was fertig ist.
 - Wer dem Erzeuger zeigt, wie seine Ware verkaufsfähig wird, bekommt, was sonst niemand bekommt: **Exklusivität**.
 - Das Wissen des Chemikers ist der Grund, warum man uns nicht umgehen kann. Es besteht aus Proben, Versuchen und Verantwortung für das Ergebnis.
@@ -226,7 +227,7 @@ In v4.1 stand Schrott aus Deutschland an erster Stelle. Im neuen Modell stehen *
 **Kasachstan ist als Quelle schwer:** Das Gallium von ERG ist an Mitsubishi verkauft. Ulba verkauft über Langfristverträge. Zhezkazganredmet (Rhenium) hat keinen bekannten Verkaufsweg. **Staatskonzerne haben meist feste Abnehmer.** Deshalb beginnen wir mit mittelgroßen privaten Erzeugern.
 
 ### 5.2 Ausfuhrregeln der Länder (Schrott) – und was für Erzeugerware offen ist
-Die meisten Zielländer verbieten oder verteuern den Schrottexport. Die Regeln nennen meist nur Eisen, Kupfer, Aluminium, Blei. **Keine Quelle nennt Hartmetall-, Tantal-, Superlegierungs- oder Katalysatorschrott ausdrücklich.** Ob Spezialschrott (HS 8101.97, 8103.30, 7503, 8112, 7112) erfasst ist, muss je Land ein Zollagent schriftlich bestätigen. **Für Zwischenprodukte und Erzeugerware gibt es je Land eigene Regeln (Zölle, Lizenzen). Die Recherche hat sie nicht geklärt** (Abschnitt 24). Alles aus Snippets.
+Die meisten Zielländer verbieten oder verteuern den Schrottexport. Die Regeln nennen meist nur Eisen, Kupfer, Aluminium, Blei. **Keine Quelle nennt Hartmetall-, Tantal-, Superlegierungs- oder Katalysatorschrott ausdrücklich.** Ob Spezialschrott (HS 8101.97, 8103.30, 7503, 8112, 7112) erfasst ist, muss je Land ein Zollagent schriftlich bestätigen. **Für Zwischenprodukte und Erzeugerware gibt es je Land eigene Regeln (Zölle, Lizenzen). Die Recherche hat sie nicht geklärt** (Abschnitt 25). Alles aus Snippets.
 
 | Land | Stand 2025/2026 | Folge für uns |
 |---|---|---|
@@ -412,14 +413,14 @@ Weil KI das Fälschen von Dokumenten leichter macht, wird die physische Gegenpr�
 | **Direkte Ansprache** von Hütten, Recyclern, Spezialchemie, Großhändlern | der eigentliche Markt – Nebenmetalle werden außerhalb der Börse gehandelt | Spezifikation erfragen; später Muster mit Analyse | ab Woche 1 |
 | **Gründungsbüro der Hochschule / des Instituts** | EXIST, Labor, Schutzrechte | Termin | Woche 1–2 |
 | **Anlaufstelle Rohstoffe** (DIHK/DERA/GTAI), Auslandshandelskammern | kostenlose Information und Kontakte zu Erzeugern | anrufen | ab Woche 1 |
-| **Lohnveredler und Lohnlabore** in EU und Türkei | Veredelung ohne eigene Anlage | Namen und Preise anfragen (offen, Abschnitt 24) | Monat 2–9 |
+| **Lohnveredler und Lohnlabore** in EU und Türkei | Veredelung ohne eigene Anlage | Namen und Preise anfragen (offen, Abschnitt 25) | Monat 2–9 |
 | **EU-Rohstoff-Mechanismus** | kostenloses Zusammenbringen von Käufern und Anbietern; schließt keine Verträge. Erste Runde April–Sept. 2026 ([DG GROW](https://single-market-economy.ec.europa.eu/news/registration-opens-raw-materials-mechanism-under-eu-energy-and-raw-materials-platform-2025-11-18_en)) | DE-Firma registriert sich als Anbieter. Termin der zweiten Runde unbekannt; ob die TR-Firma zugelassen ist, ist offen | nach Gründung |
 | **Metalshub** | B2B-Plattform, nimmt Händler als Lieferanten auf (u. a. Antimon) | Bedingungen und Gebühren unbekannt | Monat 6–18 |
 | **MMTA** (Verband der Nebenmetall-Händler) | Gegenparteien, Vertragsstandards, Glaubwürdigkeit; nur Firmen mit echtem physischem Handel ([MMTA](https://mmta.co.uk/join-the-mmta/)) | nach ersten echten Lieferungen bewerben | Jahr 1–2 |
 | **UzEx** (Kaufseite) | Zugang zu Almalyk-Produkten | über lokalen Broker; Re/Te/Se unbestätigt | Jahr 1–2 |
 | ERMA, ITIA, BIR | Fachnetzwerk | Bedingungen prüfen | Jahr 1–2 |
 | **DEİK, TİM / İMMİB** | Pflicht-Exportverband für türkische Exporteure; Delegationsreisen | TR-Firma tritt İMMİB bei | ab TR-Gründung |
-| Future Minerals Forum (Riad) | Golf-Investoren | als Besucher | Jahr 2 |
+| Future Minerals Forum (Riad) | Golf-Investoren | als Besucher; kostenlos, aber nur nach Freigabe durch den Veranstalter | **jetzt entscheiden:** nächster Termin 12.–14.01.2027 (11.6); sonst Jahr 2 |
 | Global Gateway / EU–Zentralasien | Projekte brauchen EU-Abnehmer | als Vertriebspartner | Jahr 2–5 |
 | SGS, Alex Stewart u. a. | unabhängige Prüfung großer Lieferungen | je Lieferung beauftragen | ab Probe-Lieferung |
 
@@ -477,7 +478,7 @@ Lieferantenportale mit Anmeldeadresse wurden bei keiner Firma gefunden. Der Weg 
 ### 11.4 Erzeuger nach Region
 | Region | Erzeuger | Was dort zu holen ist | Öffentlicher Kanal | Warnung |
 |---|---|---|---|---|
-| Usbekistan | Almalyk MMC | Rhenium, technisches Tellur, technisches Selen – Kandidat für Aufreinigung | Callcenter und Produktblätter auf agmk.uz; Exportabteilung nicht gefunden | offen, ob Verkauf direkt oder über die Börse UzEx (Abschnitt 24, Punkt 8) |
+| Usbekistan | Almalyk MMC | Rhenium, technisches Tellur, technisches Selen – Kandidat für Aufreinigung | Callcenter und Produktblätter auf agmk.uz; Exportabteilung nicht gefunden | offen, ob Verkauf direkt oder über die Börse UzEx (Abschnitt 25, Punkt 8) |
 | Kasachstan | ERG (Pavlodar) | Gallium, geplant 15 t/Jahr | AMM-Kongress Astana, MINEX Kazakhstan | **Menge ist an Mitsubishi gebunden** (Abnahmevertrag über durchschnittlich 15 t/Jahr); höchstens Aufreinigung oder Mehrmenge |
 | Kasachstan | Ulba Metallurgical Plant (90 % Kazatomprom) | Tantal, Niob, Beryllium; **sucht selbst Tantal-Rohstoff** – wir wären eher Lieferant oder Prüfdienst | ulba.kz; AMM-Kongress | **Vertriebstochter in Moskau, Kunden auch in Russland → erst Sanktions- und Endverbleibsprüfung, dann Kontakt zur Sache.** Beryllium und Nuklearbezug sind tabu |
 | Tadschikistan | TALCO Gold | Antimonmetall, neue Anlage bis 5.000 t/Jahr (seit Juli 2026) | über die Delegation der Deutschen Wirtschaft für Zentralasien | **50 % chinesisch (Tibet Huayu)** – Exklusivvertrag unwahrscheinlich |
@@ -536,7 +537,7 @@ Status: **V** = vom Veranstalter genannt · **L** = nur aus Messeverzeichnissen 
 | offen | EU Raw Materials Week (bisher Nov./Dez.) | Brüssel | unbekannt | Politik, Förderung | ? |
 | offen | Resourcing Tomorrow (15.–17.11. oder 30.11.–02.12.) | London | unbekannt | I, E | ? |
 
-- **Eilig: Das Future Minerals Forum ist in gut vier Wochen (12.–14.01.2027).** Die Teilnahme ist kostenlos, aber nur nach Freigabe durch den Veranstalter. Abschnitt 10 sah es erst für Jahr 2 vor. Wer hin will, registriert sich **diese Woche**. Offen ist, ob Teilnehmer ohne Firma zugelassen werden.
+- **Eilig: Das Future Minerals Forum ist in gut vier Wochen (12.–14.01.2027).** Die Teilnahme ist kostenlos, aber nur nach Freigabe durch den Veranstalter. Wer hin will, registriert sich **diese Woche**. Offen ist, ob Teilnehmer ohne Firma zugelassen werden.
 - **Terminkollision:** T.I.C. Prag (19.–22.09.) und Almaty (21.–23.09.) überschneiden sich. Wenn beide wichtig sind, teilen sich die Gründer auf. Ebenso überschneiden sich SuperReturn und AMM Astana sowie Hannover und Taschkent.
 - **Kein Termin 2027:** Maden Türkiye (nächste Ausgabe 11.–14.05.2028). Für Marokko, die Herbstmesse in Taschkent, MINEX Kazakhstan, GTR Commodities Genf und DERA gibt es noch kein Datum.
 
@@ -654,7 +655,7 @@ Die Türkei wendet EU-Sanktionen nicht an ([SWP](https://www.swp-berlin.org/en/p
 | Beteiligung | 50/50 | 50/50 direkt oder Tochter der GmbH – der Steuerberater entscheidet. Die KOSGEB-Gründerförderung verlangt, dass der Gründer selbst mind. 50 % hält; eine 100-%-Tochter der GmbH erfüllt das nicht |
 | Gründung | **nach** der Entscheidung in Woche 12 **und nach** Klärung der Förderfragen (Abschnitt 18.2) | wenn die erste Kette außerhalb der EU konkret ist (etwa Monat 12–24) |
 
-**Offen:** Wie verträgt sich die Geschäftsführung in der Türkei mit der Promotionsstelle in Deutschland und mit Falle 1 unten? Das ist eine Frage für den Steuerberater.
+**Offen:** Wie verträgt sich die Geschäftsführung in der Türkei mit der Promotionsstelle in Deutschland und mit Falle 1 unten? Das ist eine Frage für den Steuerberater. Dazu kommt: Die Geschäftsführung durch den Chemiker kann mit dem Weg zum Patentanwalt kollidieren – mit dem Berufsrecht und mit der 34-monatigen Ausbildung (Abschnitt 23.4); eine Alternative wie ein Geschäftsführer vor Ort gehört von Anfang an in die Planung.
 
 ### 13.2 Regeln in Deutschland
 | Thema | Was gilt | Wann |
@@ -1022,7 +1023,7 @@ Investoren wollen sehen: belegte Lieferungen mit Nachkalkulation, feste Käufer,
 | Monat 9–15 | Rahmenvertrag mit dem Käufer; erste regelmäßige Lieferungen; Finanzierung über Akkreditiv oder Handelsfinanzierer; erster Investor für eine einzelne Lieferung | 100.000–300.000 € im Monat |
 | Monat 12–24 | Zweite Kette; türkische Firma gründen, wenn eine Kette außerhalb der EU konkret ist (İMMİB, Substanz vor Ort); Family Office finanziert den Ausbau (Geldgeber finanziert Erzeuger oder Ware, wir halten den Liefervertrag); MMTA-Antrag; Registrierung beim EU-Rohstoff-Mechanismus | zwei Ketten; Vollzeit nach Kriterium aus 15.5 |
 
-Reisen (Usbekistan, Tadschikistan, Nordafrika) erst, wenn ein Erzeuger Proben geschickt hat und der Verkaufsweg bestätigt ist.
+Reisen (Usbekistan, Tadschikistan, Nordafrika) erst, wenn ein Erzeuger Proben geschickt hat und der Verkaufsweg bestätigt ist. Messen und Konferenzen sind die Ausnahme, weil dort viele Kontakte an einem Ort sind (11.6).
 
 ### 20.3 Jahr 3–5
 - 3–5 Ketten, zusammen 1–5 Mio. € im Monat [A].
@@ -1077,9 +1078,124 @@ Reisen (Usbekistan, Tadschikistan, Nordafrika) erst, wenn ein Erzeuger Proben ge
 
 Jede Freigabe eines Geschäfts braucht **beide** Unterschriften.
 
+**Vorbehalt zur türkischen Firma:** Will der Chemiker Patentanwalt werden, kann die Geschäftsführung mit dem Berufsrecht und mit der 34-monatigen Ausbildung in einer Kanzlei kollidieren (Abschnitt 23.4); darum von Anfang an eine Alternative einplanen, zum Beispiel einen Geschäftsführer vor Ort.
+
 ---
 
-## 23. Risiken
+## 23. Weiterbildung und Qualifikation der Gründer
+
+_Quelle: Recherche-Notiz „Weiterbildung und Patentanwalt“ (11.12.2026). **Alle Angaben stammen aus Such-Snippets**; kein Dokument wurde im Volltext geöffnet. Preise sind Momentaufnahmen einzelner Anbieter (teils netto, teils Vorjahr). Vor jeder Buchung beim Anbieter prüfen. Keine Rechtsberatung._
+
+### 23.1 Warum das in den Plan gehört
+- **KI ersetzt Regelwissen, nicht den Träger der Verantwortung.** Am schwersten zu ersetzen sind Qualifikationen, an die das Gesetz eine **persönliche Verantwortung oder Erlaubnis** knüpft (Abfall-Fachkunde, Gefahrgutbeauftragter, Strahlenschutz-Fachkunde, Patentanwaltszulassung), und Arbeit mit **körperlicher Anwesenheit** (Probenahme, Prüfung vor Ort, Verhandlung beim Erzeuger). Am leichtesten zu ersetzen ist reines Regelwissen (Zolltarif, Dokumentenprüfung). Das ist eine begründete Einschätzung, keine Studie. Sie passt zu 8.4.
+- **Einige Nachweise sind Voraussetzung für Genehmigungen.** Beispiel: Wer die Erlaubnis nach § 54 KrWG braucht, muss die Abfall-Fachkunde nachweisen – auch ohne Zertifizierung als Entsorgungsfachbetrieb ([TÜV SÜD](https://www.tuvsud.com/de-de/store/akademie/c/seminare-technik/umwelttechnik/abfall-und-entsorgung/prd-2112105)). Ob sie auch für die Anzeige nach § 53 KrWG verlangt wird, ist in der Notiz nicht belegt → Abfallbehörde fragen (13.2).
+- **Folgerung:** lieber wenige personengebundene Nachweise und ein Abschluss, der Technikverständnis belegt, als viele reine Wissenszertifikate.
+
+### 23.2 Ikrom (kaufmännisch, berufsbegleitend)
+Ikrom arbeitet Vollzeit in einem anderen Beruf. Sein Vorabschluss ist dem Plan nicht bekannt. Darum zeigt die Tabelle Wege **mit und ohne** Abitur oder Studium.
+
+**Stufe 1 – sofort (Tage bis Wochen)**
+
+| Nachweis | Dauer | Kosten (Snippets) | Zugang | Nutzen für uns |
+|---|---|---|---|---|
+| **Abfall-Fachkunde** (EfbV/AbfAEV) | 3,5–4,5 Tage; Fortbildung alle 2 Jahre (2 Tage) | 1.050–1.830 € netto ([BDE](https://www.bde.de/service/seminare/efbv-fachkunde-gem-9-efbv-und-4-und-5-abfaev-im-entsorgungsfachb/?print=1), [TÜV NORD](https://www.tuev-nord.de/de/weiterbildung/seminare/entsorgungsfachbetriebe-erwerb-des-fachkundenachweises-nach-efbv-und-abfaev)) | Lehrgang plus Anforderungen aus § 9 EfbV (Ausbildung/Praxis; Wortlaut nicht geprüft) | Voraussetzung für die Erlaubnis § 54 KrWG; nötig für Schrott und Rückstände |
+| **Exportkontrolle** | Fernlehrgang 5 Monate bei ~8 Std./Woche; oder IHK-Lehrgang 6 Tage; oder Onlinekurs | ab 2.820 € (AWA-Fernlehrgang, Portalangabe); 629 € (AWA-Onlinekurs); IHK-Preis nicht gefunden | offen | Güterlisten, Embargos, internes Kontrollprogramm, Haftung; passt zu Ikroms Compliance-Rolle (Abschnitt 22). Kompetenznachweis, kein gesetzlicher Titel |
+| **Gefahrgutbeauftragter** | Schulung (Dauer nicht belegt) + IHK-Prüfung 100 Min.; gilt 5 Jahre | Lehrgang 920 € netto (TÜV NORD) + Prüfung z. B. 190 € ([IHK Karlsruhe](https://www.ihk.de/karlsruhe/fachthemen/verkehr/sachkundepruefungen-verkehr/schulung-und-pruefung-der-gefahrgutbeauftragten-3187576)) | offen | nur nötig, wenn wir Gefahrgut versenden; Alternative bleibt der externe Beauftragte (13.2) |
+| **CDCS** (Akkreditiv-Spezialist, LIBF) | Prüfung innerhalb von 12 Monaten nach Anmeldung | £750 (LIBF); BAFT nennt £615–695 | offen | international anerkannter Nachweis für Akkreditive; hilft im Bankgespräch |
+| **Probenahme LAGA PN 98** | 1 Tag; Auffrischung alle 5 Jahre empfohlen | 470–550 € netto | offen | Probenahme fester Abfälle. Kurse für Erze und Konzentrate wurden nicht recherchiert |
+| **RMI-E-Learning** (OECD-Sorgfaltspflicht) | Selbstlernkurse | kostenlos ([RMI](https://www.responsiblemineralsinitiative.org/training)) | Zugang über die RBA Learning Academy | Grundlage für Abschnitt 7; sofort möglich |
+
+Summe für Abfall-Fachkunde, Exportkontrolle, Gefahrgut, PN 98 und CDCS: grob **6.000–8.000 € netto** (eigene Addition aus der Notiz) [A]. Das steht bisher nicht in den Startkosten (15.7).
+
+**Stufe 2 – 1 bis 2 Jahre (IHK-Abschlüsse, ohne Abitur möglich)**
+
+| Abschluss | Dauer | Kosten | Zugang | Nutzen für uns |
+|---|---|---|---|---|
+| **Geprüfter Fachwirt für Außenwirtschaft – Bachelor Professional in Foreign Trade** (Verordnung von 2023; den „Fachkaufmann für Außenwirtschaft“ gibt es unter diesem Namen nicht mehr) | Fernlehrgang 18 Monate (sgd) | keine belastbare Zahl gefunden (ein Portal nennt 1.000–5.000 €) | § 53c BBiG plus z. B. kaufmännische Ausbildung im Groß- und Außenhandel; weitere Wege über Berufspraxis stehen in § 2 der Verordnung (Wortlaut nicht geprüft). Kein Abitur nötig | Außenhandelsgeschäfte, Kalkulation, Außenwirtschaftsrecht, Risiko. Öffnet den Hochschulzugang ohne Abitur. Mit vorhandenem Studium inhaltlich nützlich, formal nicht nötig |
+| ggf. **Geprüfter Betriebswirt** – Master Professional in Business Management (DQR 7) | 13–16 Monate berufsbegleitend | Lehrgang 3.950–4.500 € + Prüfung 730 € (einzelne IHKs) | Fachwirt oder vergleichbarer Fortbildungsabschluss | Unternehmensführung; nur sinnvoll, wenn kein Studium folgt |
+
+**Aufstiegs-BAföG:** Lehrgangs- und Prüfungsgebühren bis 15.000 € sind förderfähig: 50 % Zuschuss, für den Rest ein KfW-Darlehen, von dem bei bestandener Prüfung die Hälfte erlassen wird. Unabhängig von Alter, Einkommen und Vermögen. Rechenbeispiel der IHK Freiburg (anderer Fachwirt): 4.900 € Kosten → 1.225 € Eigenanteil ([IHK Freiburg](https://www.ihk.de/freiburg/akademie/praxisstudium-wirtschaftsfachwirt-in-ihk2-6987010)). Aktuelle Sätze nicht an der Primärquelle geprüft.
+
+**Stufe 3 – 3 bis 6 Jahre (Studium neben dem Beruf)**
+
+| Studium | Dauer | Kosten | Zugang | Nutzen für uns |
+|---|---|---|---|---|
+| **Wirtschaftsingenieurwesen (B.Eng.) im Fernstudium** (IU, Euro-FH, Fresenius, Wilhelm Büchner u. a.) | 36 Monate Regelzeit; Teilzeit 48–72 Monate | ~14.000–19.000 € gesamt (259–379 €/Monat) | auch ohne Abitur: mit Fortbildungsabschluss (z. B. Fachwirt) oder Ausbildung + 3 Jahre Beruf + Eignungsprüfung (Euro-FH) | technische Sprache (Werkstoffe, Verfahrenstechnik) – genau das fehlt auf der kaufmännischen Seite |
+| **LL.B. FernUni Hagen** | in der Notiz nicht belegt | 1.870 € (Vollzeit) bzw. 2.020 € (Teilzeit) gesamt + ~9 €/Semester | kein NC; auch für beruflich Qualifizierte ohne Abitur | Vertrags- und Außenwirtschaftsrecht; etwa ein Achtel der Kosten des B.Eng. |
+| **MCA Uni Münster** (Master of Customs Administration; Zoll-, Steuer-, Außenwirtschaftsrecht) | Teilzeit, ~20 Monate (Fremdverzeichnis); Start jährlich im September | **nicht gefunden** | nicht gefunden; als weiterbildender Master vermutlich mit Erststudium [A] | engste fachliche Passung für Zoll und Außenwirtschaft |
+| **DAS Commodity Trading Uni Genf** | eine Kohorte August–Juni | CHF 17.000 + CHF 250 Bewerbung (Kohorte 2026/27 nicht bestätigt) | in der Notiz nicht belegt; vermutlich Erststudium oder Berufserfahrung [A] | Handelspraxis und Netzwerk im Rohstoffhandel. Der Genfer M.Sc. verlangt eine Trainee-Stelle im Handelshaus und passt nicht zu einem deutschen Vollzeitjob |
+
+B.Eng. und LL.B. gleichzeitig neben einem Vollzeitjob sind unrealistisch. Ein Fernstudium Rohstoffe oder Metallurgie (Freiberg, Clausthal) wurde nicht bestätigt; diese Tiefe kommt vom Chemiker.
+
+**Empfohlene Reihenfolge, gebunden an den Fahrplan (Abschnitt 20):**
+
+| Schritt im Plan | Vorher erledigt |
+|---|---|
+| erste 90 Tage | RMI-E-Learning (kostenlos); Abfall-Fachkunde und Exportkontroll-Kurs **buchen** [A] |
+| erster Ankauf von Schrott oder Rückständen (kleine Abschlüsse, 6.2) | **Abfall-Fachkunde**; Anzeige oder Erlaubnis mit der Behörde geklärt |
+| erste Ausfuhr aus der EU und erste Probe-Lieferung über eine Grenze (Monat 4–9) | **Exportkontrolle** |
+| erster eigener Versand von Gefahrgut | Gefahrgutbeauftragter – oder externer Beauftragter |
+| erstes Akkreditiv (Monat 9–15) | CDCS oder zumindest begonnen |
+| Probenahme-Aufsicht als bezahlter Dienst (6.3) | PN 98 – eher beim Chemiker (23.3) |
+| nach der Entscheidung in Woche 12, wenn das Modell trägt | Fachwirt für Außenwirtschaft beginnen (ohne Studium) **oder** MCA/Genf prüfen (mit Studium) |
+| ab Jahr 3 | ein Studium – nur eines, und nur wenn die Firma es zeitlich trägt |
+
+**Sprachen:** Russisch (Kasachstan, Usbekistan), Türkisch und Arabisch oder Französisch (Nordafrika) sind für Gespräche vor Ort nützlich. Türkisch ist über den Chemiker schon im Team. Kurse, Preise und Dauer wurden **nicht recherchiert**.
+
+### 23.3 Chemiker (Partner)
+
+**(1) Deutscher Patentanwalt**
+- **Voraussetzungen:** abgeschlossenes naturwissenschaftliches oder technisches Hochschulstudium (§ 6 PAO) – der Chemie-Master erfüllt das. Dazu **ein Jahr praktische technische Tätigkeit**. Eine Promotion kann darauf nur **im Einzelfall** angerechnet werden; die Promotionsurkunde allein genügt nicht (DPMA-Merkblatt, Snippet). → **Jetzt** beim Institut eine ausführliche Tätigkeitsbescheinigung anfordern: Inhalt der Arbeit (Labor, Anlagen, Analytik), Zeitraum, Wochenstunden.
+- **Ausbildung: mindestens 34 Monate** – mindestens 26 Monate bei einem Patentanwalt oder in einer Patentabteilung, 2 Monate beim DPMA, 6 Monate beim Bundespatentgericht ([DPMA](https://www.dpma.de/dpma/wir_ueber_uns/weitere_aufgaben/patentanwaltsausbildung/index.html)). Dann die Prüfung. Realistisch 3 bis 3,5 Jahre nach der Promotion.
+- **Begleitstudium FernUni Hagen** „Recht für Patentanwältinnen und Patentanwälte“: zwei Jahre, 2.400 € für Kandidaten (ab 2026); Zulassung über Benennung durch die Patentanwaltskammer.
+- **Gehalt als Kandidat** (Karriereportal, evtl. veraltet): etwa 44.000–48.000 € brutto im Jahr in Kanzleien, bis etwa 55.000 € im Konzern. In den Abschnitten bei Amt und Gericht gibt es kein Gehalt, nur ein mögliches Unterhaltsdarlehen des DPMA.
+
+**(2) European Patent Attorney (EQE)**
+- Die Prüfung ist seit 2025 modular (Vorprüfung F, dann M1–M4). Nötig sind 1, 2 und 3 Jahre **beaufsichtigte** Berufspraxis für F, M1/M2 und M3/M4. Teilzeit zählt anteilig.
+- **Zeit in der eigenen Handelsfirma zählt praktisch nicht.** Sie zählt nur, wenn die Firma selbst europäische Patente anmeldet und er sie als Angestellter tatsächlich vor dem EPA vertritt ([EPA-Rechtsprechung](https://www.epo.org/en/legal/case-law/2025/clr_v_c_2_1_2.html)). Der effiziente Weg: die EQE-Zeit in derselben Kanzlei sammeln wie die deutsche Ausbildung – dieselben rund drei Jahre zählen für beides.
+
+**(3) Zwischenstufen neben der Firma** (ersetzen keinen Teil der Patentanwaltsausbildung)
+
+| Angebot | Dauer | Kosten |
+|---|---|---|
+| Patentingenieur/Patentmanager, PATON (TU Ilmenau) | 1–2 Jahre berufsbegleitend, Abschlussprüfung | 2.475 € bzw. 3.150 € (Zuordnung im Flyer unklar) |
+| Patent- und Innovationsschutz, Uni Saarland (Fernkurs) | 1 Jahr, eine Präsenzphase | nicht gefunden |
+| Hochschulzertifikat Patentmanagement, Wilhelm Büchner Hochschule (WBH) | ~2 Monate | 1.150 € |
+| Hagen-Studium „Recht für Patentanwälte“ für Nicht-Kandidaten (§ 10a PAO) | 2 Jahre | 5.600 € |
+
+**(4) Zusatznachweise, die der Firma sofort nützen**
+- **Strahlenschutz-Fachkunde R2.2** – nur falls ein RFA-Handgerät gekauft wird (13.2): Kurs 2,5 Tage (KIT), danach Bescheinigung der Behörde. Preis nicht gefunden.
+- **ISO/IEC 17025, interner Auditor** – Kurse von 1 Tag (TÜV SÜD, VOREST); Preise nicht gefunden. Grundlage für das spätere eigene Labor (20.4).
+- **Probenahme PN 98** – 1 Tag, 470–550 € netto.
+- **Sachkunde § 11 ChemVerbotsV** – falls wir gefährliche Stoffe abgeben: Prüfung vor der Landesbehörde, Vorbereitungskurs etwa 3 Tage, Fortbildung alle 6 Jahre.
+
+So ist jede personengebundene Pflichtrolle einmal besetzt: der Chemiker die technischen (Strahlenschutz, Labor, Probenahme), Ikrom die handels- und zollrechtlichen.
+
+### 23.4 Folgen für die Firma – klar gesagt
+1. **Die 34 Monate finden nicht in unserer Firma statt.** Der Hauptabschnitt läuft in einer Patentanwaltskanzlei oder der Patentabteilung eines Unternehmens; unser Handelshaus kann nicht ausbilden. **Der Chemiker fällt damit für etwa drei Jahre als Vollzeitkraft der Firma aus.** Arbeit für die Firma ist in dieser Zeit höchstens Nebentätigkeit und hängt vom Vertrag mit der Ausbildungskanzlei ab. Ob eine Ausbildung in Teilzeit möglich ist, ist offen. → Wir müssen festlegen, **wann** diese drei Jahre liegen (23.5).
+2. **Zugelassener Patentanwalt und Geschäftsführer eines Handelsunternehmens: möglicher Konflikt.** Eine Tätigkeit, die mit der Stellung als unabhängiges Organ der Rechtspflege unvereinbar ist, kann die Zulassung verhindern (§ 14 PAO) oder zum Widerruf führen (§ 21 PAO). Die bloße **Beteiligung als Gesellschafter** gilt nach dem Wortlaut als unkritisch, weil die Vorschrift an eine Tätigkeit anknüpft (Einschätzung). Die **aktive Geschäftsführung** einer Handelsfirma kann kollidieren; ein Urteil genau zu diesem Fall wurde nicht gefunden, nur vergleichbare Entscheidungen zu Rechtsanwälten. → **Vor** einer dauerhaften Übernahme der Geschäftsführung der türkischen Firma (13.1) die Patentanwaltskammer fragen. Ausweichlösungen: Geschäftsführer vor Ort in der Türkei, der Chemiker bleibt Gesellschafter oder Beirat; Zulassung als Syndikuspatentanwalt prüfen (für die eigene Firma nicht belegt).
+3. **Erfindungen.** Solange der Chemiker beim Institut angestellt ist, sind Erfindungen aus seiner Dienstarbeit Diensterfindungen; nimmt das Institut sie in Anspruch, gehören sie dem Institut. § 42 ArbnErfG (30 % der Verwertungseinnahmen für den Erfinder, Publikationsfreiheit) gilt nach dem Wortlaut für Beschäftigte **an Hochschulen**. Ob er für ein außeruniversitäres Institut gilt, ist **unklar**. Je näher unser Verfahren an seinem Promotionsthema liegt, desto größer das Risiko → Thema, Zeit, Geräte und Laborbuch trennen; früh mit der Transferstelle reden (Abschnitt 14).
+4. **EXIST-Forschungstransfer** verlangt schon in Phase I eine Schutzrechtsübersicht, ein Konzept zum Erwerb der Schutzrechte vom Institut und eine Betrachtung der Handlungsfreiheit ([EXIST](https://exist.de/wp-content/uploads/2026/03/260218-Anlage-I_2a_b.pdf)). Für Phase II müssen Wissen und Schutzrechte der Firma uneingeschränkt zur Verfügung stehen. Das ergänzt Abschnitt 18.3.
+5. **Nutzen für die Firma:** eigene Patentanmeldungen für Veredelungsverfahren; die Abwägung Patent oder Betriebsgeheimnis; Prüfung der Handlungsfreiheit (Freedom to Operate), bevor wir einem Käufer eine Spezifikation zusagen; Lizenzverhandlung mit dem Institut auf Augenhöhe; Lizenzklauseln in Exklusivverträgen; später Lizenzen auf eigene Verfahren (20.5).
+
+### 23.5 Zeitleiste für beide Gründer [A]
+
+| Zeit | Stufe im Plan (Abschnitt 21) | Ikrom | Chemiker |
+|---|---|---|---|
+| **Jahr 1** | 90-Tage-Test, erste Kette | RMI-E-Learning; Abfall-Fachkunde; Exportkontrolle; CDCS vor dem ersten Akkreditiv | Tätigkeitsbescheinigung vom Institut; Frage an die Patentanwaltskammer; PN 98; R2.2 nur bei Gerätekauf; ggf. PATON oder Saarland als Einstieg |
+| **Jahr 2–3** | zweite Kette, türkische Firma entsteht | Fachwirt für Außenwirtschaft (ohne Studium) oder MCA/Genf (mit Studium); Gefahrgut bei Bedarf | Promotion abschließen; ISO/IEC 17025; **Entscheidung Patentanwalt ja oder nein** – und wann |
+| **Jahr 4–6** | Lieferkettenhaus, eigenes Labor, erstes Patent | ein Studium (Wirtschaftsingenieurwesen oder LL.B.), wenn die Firma es trägt | **entweder** Kandidatenzeit von rund drei Jahren in einer Kanzlei, zugleich EQE – dann braucht die Firma für diese Zeit einen Laborleiter und in der Türkei einen Geschäftsführer vor Ort; **oder** Verzicht auf die Zulassung: Zwischenstufen aus 23.3 und ein externer Patentanwalt |
+
+**Der Zielkonflikt:** Genau in Jahr 3–5 braucht der Plan den Chemiker am meisten (20.3: eigenes Labor, türkische Firma aktiv, erstes Patent). Die Kandidatenzeit fällt in dieselbe Phase. Zwei Auswege: früh gehen, gleich nach der Promotion und bevor die türkische Firma läuft; oder spät, wenn Mitarbeiter das Labor tragen. Wann die Promotion endet, steht nicht im Plan. Die Entscheidung gehört in den Partnervertrag.
+
+### 23.6 Vorbehalte und offene Punkte
+- Alle Angaben aus Such-Snippets. Preise und Termine sind Momentaufnahmen; bei den Anbietern prüfen. Keine Rechtsberatung.
+- **Offen:** Ausbildung zum Patentanwalt in Teilzeit; genauer Wortlaut der §§ 14 und 21 PAO und Praxis der Kammer bei gewerblichem Zweitberuf; Nebentätigkeit während der Kandidatenzeit; Anwendung von § 42 ArbnErfG auf außeruniversitäre Institute; wie viel Promotionszeit das DPMA anrechnet.
+- **Offen bei Ikrom:** Gebühren und Zugang des MCA Münster; Gebühren des Fachwirts für Außenwirtschaft; Dauer des LL.B.; persönliche Voraussetzungen der Abfall-Fachkunde (§ 9 EfbV); Zugang zum Genfer DAS; Kurse zur Sanktions-Compliance (keine Treffer); Sprachkurse.
+
+---
+
+## 24. Risiken
 
 | Risiko | Antwort |
 |---|---|
@@ -1112,7 +1228,7 @@ Jede Freigabe eines Geschäfts braucht **beide** Unterschriften.
 
 ---
 
-## 24. Offene Punkte, die nur echte Anfragen klären
+## 25. Offene Punkte, die nur echte Anfragen klären
 
 Die Recherche kommt hier nicht weiter. Diese Punkte entscheiden über die Zahlen im Plan.
 
@@ -1148,11 +1264,13 @@ Die Recherche kommt hier nicht weiter. Diese Punkte entscheiden über die Zahlen
 - [ ] Delegation der Deutschen Wirtschaft für Zentralasien und AHK Türkei anschreiben; Beiträge der Verbände aus 11.7 anfragen.
 - [ ] Erstgespräch beim Anwalt: Erfindungsrechte, Exklusivvertrag, Beratungshaftung, Sanktionen.
 - [ ] Partnervertrag mit Regel für Erfindungen und Patente.
+- [ ] Ikrom bucht in den ersten 90 Tagen die Abfall-Fachkunde und einen Exportkontroll-Kurs [A] (23.2).
+- [ ] Der Chemiker fordert beim Institut die ausführliche Tätigkeitsbescheinigung an und fragt die Patentanwaltskammer, ob ein Patentanwalt Geschäftsführer der türkischen Firma sein darf (23.3, 23.4).
 - [ ] Woche 12: Entscheidung nach dem Kriterium aus 20.1.
 
 ---
 
-## 25. Fazit
+## 26. Fazit
 
 Der Wert dieser Firma liegt nicht in einem Metall und nicht in der Vermittlung. Er liegt darin, **Ware, die knapp an der Spezifikation vorbeigeht, verkaufsfähig zu machen** – und dafür den Liefervertrag zu bekommen. Daraus entstehen wenige, große Lieferketten, die uns gehören. Kleine Abschlüsse und Dienste bezahlen den Aufbau. Investoren finanzieren die Ware. Software und Nachweise halten die Ketten sauber.
 
