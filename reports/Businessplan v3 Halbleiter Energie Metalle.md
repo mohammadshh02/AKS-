@@ -60,6 +60,17 @@ Wenn ein Metall uninteressant wird, wechseln wir zum nächsten (z. B. Seltene Er
 | Jahr 5–10 | **Lieferkettenpartner** | langfristige Verträge mit Hütten/Industrie, Beteiligungen an Recycling-Projekten, Investoren je Projekt |
 | Jahr 10+ | **Rohstoffhaus** | eigene Sachwerte (Anlagen, Beteiligungen), mehrere Standorte, zweite Generation Mitarbeiter |
 
+### 3.5 Ziel: eigenes Recycling
+Ikrom und Partner wollen langfristig **selbst recyceln**, nicht nur handeln. Der Handel ist der Weg dorthin: Er bringt Kunden, Lieferanten, Mengen, Daten über Schrottqualitäten und Kapital.
+
+| Schritt | Was | Was es braucht [A] |
+|---|---|---|
+| 1 | Sortieren und Vorbehandeln (Hartmetall nach Sorte/Kobalt, Ge/Ga-Schrott sammeln und aufkonzentrieren) | Halle/Lager, Analytik, Abfall-Anzeige, ggf. Zertifizierung als **Entsorgungsfachbetrieb** |
+| 2 | Eigenes Verfahren im kleinen Maßstab (z. B. Rückgewinnung aus Schleifschlamm, Ge/Ga aus Produktionsresten) | Labor, Versuche des Chemikers, Förderung (EU/Bund), ggf. **Patent** |
+| 3 | Eigene Recyclinganlage | Genehmigung nach Bundes-Immissionsschutzgesetz, Investoren/strategische Partner, Abnahmeverträge |
+
+**Patente:** Ein eigenes Recyclingverfahren mit Patent ist der stärkste Schutz vor Konkurrenz und für Investoren besonders wertvoll. Wenn der Partner Patentanwalt wird, passt das genau dazu.
+
 ## 4. Zwei Firmen: was läuft wo
 
 ### 4.1 Grundregel
